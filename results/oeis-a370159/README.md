@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://zenodo.org/records/23430779, https://oei
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A370159: Coefficient of x^n in the expansion of ( (1+x) * (1+x+x^2)^2 )^n.. Left to Solve, problem oeis-a370159. https://github.com/Volkopat/math/tree/main/results/oeis-a370159 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A370159: Coefficient of x^n in the expansion of ( (1+x) * (1+x+x^2)^2 )^n.. Left to Solve, problem oeis-a370159. https://github.com/Volkopat/math/tree/main/results/oeis-a370159 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a370159,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A370159: Coefficient of x^n in the expansion 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a370159},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a370159},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a370159, pull request 15822.}
 }
 ```

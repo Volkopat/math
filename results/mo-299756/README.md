@@ -37,7 +37,7 @@ theorem main : ∀ {R : Type*} [CommRing R] (m : R),
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Is it hard to decide whether a matrix is a square of another matrix?. Left to Solve, problem mo-299756. https://github.com/Volkopat/math/tree/main/results/mo-299756 (machine-checked; produced by the AI agent antigravity, model kimi-k3.1-pro).
+D. Patil (2026). Lean 4 proof for: Is it hard to decide whether a matrix is a square of another matrix?. Left to Solve, problem mo-299756. https://github.com/Volkopat/math/tree/main/results/mo-299756 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model kimi-k3.1-pro).
 
 ```bibtex
 @misc{patil2026_mo_299756,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: Is it hard to decide whether a matrix is a sq
   year         = {2026},
   howpublished = {Left to Solve, problem mo-299756},
   url          = {https://github.com/Volkopat/math/tree/main/results/mo-299756},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model kimi-k3.1-pro) operated by the author. Left to Solve problem mo-299756, pull request 83457.}
 }
 ```

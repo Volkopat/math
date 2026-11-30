@@ -29,7 +29,7 @@ theorem main : ∀ n k : ℕ, 1 ≤ k → a (n + k) ≡ a n [MOD k]
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A361036: a(n) = n! * [x^n] (1 + x)^n * exp(x*(1 + x)^n).. Left to Solve, problem oeis-a361036. https://github.com/Volkopat/math/tree/main/results/oeis-a361036 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A361036: a(n) = n! * [x^n] (1 + x)^n * exp(x*(1 + x)^n).. Left to Solve, problem oeis-a361036. https://github.com/Volkopat/math/tree/main/results/oeis-a361036 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a361036,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 proof for: A361036: a(n) = n! * [x^n] (1 + x)^n * exp(x*
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a361036},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a361036},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a361036, pull request 34866.}
 }
 ```

@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A370258, https://oeis.org/A1025
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A370258: Triangle read by rows: T(n, k) = binomial(n, k)*binomial(2*n+k, k), 0 <= k <= n.. Left to Solve, problem oeis-a370258. https://github.com/Volkopat/math/tree/main/results/oeis-a370258 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A370258: Triangle read by rows: T(n, k) = binomial(n, k)*binomial(2*n+k, k), 0 <= k <= n.. Left to Solve, problem oeis-a370258. https://github.com/Volkopat/math/tree/main/results/oeis-a370258 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a370258,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A370258: Triangle read by rows: T(n, k) = bin
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a370258},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a370258},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a370258, pull request 31534.}
 }
 ```

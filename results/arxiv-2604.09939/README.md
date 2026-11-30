@@ -45,7 +45,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Normed lattices majorizing in their norm completions. Left to Solve, problem arxiv-2604.09939. https://github.com/Volkopat/math/tree/main/results/arxiv-2604.09939 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Normed lattices majorizing in their norm completions. Left to Solve, problem arxiv-2604.09939. https://github.com/Volkopat/math/tree/main/results/arxiv-2604.09939 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2604_09939,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: Normed lattices majorizing in their norm comp
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2604.09939},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2604.09939},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2604.09939, pull request 42994.}
 }
 ```

@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A217772, https://arxiv.org/abs/
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A217772: a(n) = ((p+1)*(3p)!/((2p-1)!*(p+1)!*2p) - 3)/(3p^3), where p is the n-th prime.. Left to Solve, problem oeis-a217772. https://github.com/Volkopat/math/tree/main/results/oeis-a217772 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A217772: a(n) = ((p+1)*(3p)!/((2p-1)!*(p+1)!*2p) - 3)/(3p^3), where p is the n-th prime.. Left to Solve, problem oeis-a217772. https://github.com/Volkopat/math/tree/main/results/oeis-a217772 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a217772,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A217772: a(n) = ((p+1)*(3p)!/((2p-1)!*(p+1)!*
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a217772},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a217772},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a217772, pull request 29761.}
 }
 ```

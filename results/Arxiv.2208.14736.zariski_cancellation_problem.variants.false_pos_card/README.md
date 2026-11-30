@@ -28,7 +28,7 @@ theorem zariski_cancellation_problem.variants.false_pos_card
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Zariski Cancellation — false pos card. Left to Solve, problem Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card. https://github.com/Volkopat/math/tree/main/results/Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Zariski Cancellation — false pos card. Left to Solve, problem Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card. https://github.com/Volkopat/math/tree/main/results/Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2208_14736_zariski_cancellation_problem_variants_false_pos_card,
@@ -37,6 +37,7 @@ D. Patil (2026). Lean 4 proof for: Zariski Cancellation — false pos card. Left
   year         = {2026},
   howpublished = {Left to Solve, problem Arxiv.2208.14736.zariski\_cancellation\_problem.variants.false\_pos\_card},
   url          = {https://github.com/Volkopat/math/tree/main/results/Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Arxiv.2208.14736.zariski\_cancellation\_problem.variants.false\_pos\_card, pull request 9177.}
 }
 ```

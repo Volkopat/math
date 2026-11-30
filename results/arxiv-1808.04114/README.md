@@ -58,7 +58,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers. Left to Solve, problem arxiv-1808.04114. https://github.com/Volkopat/math/tree/main/results/arxiv-1808.04114 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers. Left to Solve, problem arxiv-1808.04114. https://github.com/Volkopat/math/tree/main/results/arxiv-1808.04114 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_1808_04114,
@@ -67,6 +67,7 @@ D. Patil (2026). Lean 4 proof for: Enumerating five families of pattern-avoiding
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-1808.04114},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-1808.04114},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-1808.04114, pull request 48816.}
 }
 ```

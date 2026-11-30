@@ -49,7 +49,7 @@ Evidence cited by the reviewer: https://oeis.org/A381363, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A381363: G.f. A(x) satisfies 1/2 = Sum_{n=-oo..+oo} x^n*A(x)^n * (A(x)^n + x)^(3*n-1) * (x^n + A(x))^(3*n-1).. Left to Solve, problem oeis-a381363. https://github.com/Volkopat/math/tree/main/results/oeis-a381363 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A381363: G.f. A(x) satisfies 1/2 = Sum_{n=-oo..+oo} x^n*A(x)^n * (A(x)^n + x)^(3*n-1) * (x^n + A(x))^(3*n-1).. Left to Solve, problem oeis-a381363. https://github.com/Volkopat/math/tree/main/results/oeis-a381363 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a381363,
@@ -58,6 +58,7 @@ D. Patil (2026). Lean 4 proof for: A381363: G.f. A(x) satisfies 1/2 = Sum_{n=-oo
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a381363},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a381363},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a381363, pull request 31509.}
 }
 ```

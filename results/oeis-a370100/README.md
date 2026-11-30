@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A370100, https://oeis.org/A3523
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A370100: a(n) = Sum_{k=0..n} binomial(4*n,k) * binomial(2*n-k-1,n-k).. Left to Solve, problem oeis-a370100. https://github.com/Volkopat/math/tree/main/results/oeis-a370100 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A370100: a(n) = Sum_{k=0..n} binomial(4*n,k) * binomial(2*n-k-1,n-k).. Left to Solve, problem oeis-a370100. https://github.com/Volkopat/math/tree/main/results/oeis-a370100 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a370100,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A370100: a(n) = Sum_{k=0..n} binomial(4*n,k) 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a370100},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a370100},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a370100, pull request 31830.}
 }
 ```

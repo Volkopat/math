@@ -43,7 +43,7 @@ Evidence cited by the reviewer: https://oeis.org/A262415, https://oeis.org/A2624
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A262415: Number of (n+1) X (3+1) 0..1 arrays with each row divisible by 3 and column not divisible by 3, read as a binary number with top a. Left to Solve, problem oeis-a262415. https://github.com/Volkopat/math/tree/main/results/oeis-a262415 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A262415: Number of (n+1) X (3+1) 0..1 arrays with each row divisible by 3 and column not divisible by 3, read as a binary number with top a. Left to Solve, problem oeis-a262415. https://github.com/Volkopat/math/tree/main/results/oeis-a262415 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a262415,
@@ -52,6 +52,7 @@ D. Patil (2026). Lean 4 proof for: A262415: Number of (n+1) X (3+1) 0..1 arrays 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a262415},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a262415},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a262415, pull request 27625.}
 }
 ```

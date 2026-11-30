@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A294359, https://oeis.org/A2944
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A294359: a(n) = [x^n] F(x)^(-(n+1)^2) such that F(x) = F(x^2) + x*F(x^4), where F(x) = Sum_{n>=0} x^A003714(n) and A003714 is the Fibbinary. Left to Solve, problem oeis-a294359. https://github.com/Volkopat/math/tree/main/results/oeis-a294359 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A294359: a(n) = [x^n] F(x)^(-(n+1)^2) such that F(x) = F(x^2) + x*F(x^4), where F(x) = Sum_{n>=0} x^A003714(n) and A003714 is the Fibbinary. Left to Solve, problem oeis-a294359. https://github.com/Volkopat/math/tree/main/results/oeis-a294359 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a294359,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 proof for: A294359: a(n) = [x^n] F(x)^(-(n+1)^2) such th
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a294359},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a294359},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a294359, pull request 34143.}
 }
 ```

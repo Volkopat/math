@@ -35,7 +35,7 @@ Evidence cited by the reviewer: https://oeis.org/A056606, https://zenodo.org/rec
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A056606: Squarefree kernel of lcm(binomial(n,0), ..., binomial(n,n)).. Left to Solve, problem oeis-a056606. https://github.com/Volkopat/math/tree/main/results/oeis-a056606 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A056606: Squarefree kernel of lcm(binomial(n,0), ..., binomial(n,n)).. Left to Solve, problem oeis-a056606. https://github.com/Volkopat/math/tree/main/results/oeis-a056606 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a056606,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: A056606: Squarefree kernel of lcm(binomial(n,
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a056606},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a056606},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a056606, pull request 34969.}
 }
 ```

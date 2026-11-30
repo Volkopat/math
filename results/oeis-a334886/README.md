@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A334886, https://arxiv.org/abs/
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A334886: Numerator of 2*Sum{k=0..n} binomial(n,k)^2*binomial(n+k,k)^2*(H(n+k)-H(n-k)) where H(n)=Sum{k=1..n} 1/k.. Left to Solve, problem oeis-a334886. https://github.com/Volkopat/math/tree/main/results/oeis-a334886 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A334886: Numerator of 2*Sum{k=0..n} binomial(n,k)^2*binomial(n+k,k)^2*(H(n+k)-H(n-k)) where H(n)=Sum{k=1..n} 1/k.. Left to Solve, problem oeis-a334886. https://github.com/Volkopat/math/tree/main/results/oeis-a334886 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a334886,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A334886: Numerator of 2*Sum{k=0..n} binomial(
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a334886},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a334886},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a334886, pull request 15147.}
 }
 ```

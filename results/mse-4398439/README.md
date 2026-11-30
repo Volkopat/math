@@ -33,7 +33,7 @@ Evidence cited by the reviewer: https://math.stackexchange.com/questions/4398439
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: (Dis)prove $\frac{4(3\sqrt2-4)}{a+b+c+d}+\sum\limits_{cyc}\frac1{\sqrt a}\geq3\sqrt2$ for positive $a$, $b$, $c$, $d$ with $\sum_{cyc}\frac1{1+a}=2$. Left to Solve, problem mse-4398439. https://github.com/Volkopat/math/tree/main/results/mse-4398439 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: (Dis)prove $\frac{4(3\sqrt2-4)}{a+b+c+d}+\sum\limits_{cyc}\frac1{\sqrt a}\geq3\sqrt2$ for positive $a$, $b$, $c$, $d$ with $\sum_{cyc}\frac1{1+a}=2$. Left to Solve, problem mse-4398439. https://github.com/Volkopat/math/tree/main/results/mse-4398439 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_mse_4398439,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 proof for: (Dis)prove $\frac{4(3\sqrt2-4)}{a+b+c+d}+\sum
   year         = {2026},
   howpublished = {Left to Solve, problem mse-4398439},
   url          = {https://github.com/Volkopat/math/tree/main/results/mse-4398439},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem mse-4398439, pull request 29998.}
 }
 ```

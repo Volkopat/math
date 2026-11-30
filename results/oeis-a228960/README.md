@@ -31,7 +31,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A228960: a(n) = [x^n] (1 + x + x^3 + x^4)^n.. Left to Solve, problem oeis-a228960. https://github.com/Volkopat/math/tree/main/results/oeis-a228960 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A228960: a(n) = [x^n] (1 + x + x^3 + x^4)^n.. Left to Solve, problem oeis-a228960. https://github.com/Volkopat/math/tree/main/results/oeis-a228960 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a228960,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: A228960: a(n) = [x^n] (1 + x + x^3 + x^4)^n..
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a228960},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a228960},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a228960, pull request 29934.}
 }
 ```

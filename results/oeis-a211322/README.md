@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://oeis.org/A211322, https://oeis.org/A2113
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A211322: Number of (n+1) X (n+1) -3..3 symmetric matrices with every 2 X 2 subblock having sum zero and one or two distinct values.. Left to Solve, problem oeis-a211322. https://github.com/Volkopat/math/tree/main/results/oeis-a211322 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A211322: Number of (n+1) X (n+1) -3..3 symmetric matrices with every 2 X 2 subblock having sum zero and one or two distinct values.. Left to Solve, problem oeis-a211322. https://github.com/Volkopat/math/tree/main/results/oeis-a211322 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a211322,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 proof for: A211322: Number of (n+1) X (n+1) -3..3 symmet
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a211322},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a211322},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a211322, pull request 31107.}
 }
 ```

@@ -31,7 +31,7 @@ theorem green_70.variants.empty_pentagon :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Ben Green's Open Problem 70 — empty pentagon. Left to Solve, problem Green70.green_70.variants.empty_pentagon. https://github.com/Volkopat/math/tree/main/results/Green70.green_70.variants.empty_pentagon (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Ben Green's Open Problem 70 — empty pentagon. Left to Solve, problem Green70.green_70.variants.empty_pentagon. https://github.com/Volkopat/math/tree/main/results/Green70.green_70.variants.empty_pentagon . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_green70_green_70_variants_empty_pentagon,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: Ben Green's Open Problem 70 — empty pentago
   year         = {2026},
   howpublished = {Left to Solve, problem Green70.green\_70.variants.empty\_pentagon},
   url          = {https://github.com/Volkopat/math/tree/main/results/Green70.green_70.variants.empty_pentagon},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Green70.green\_70.variants.empty\_pentagon, pull request 5204.}
 }
 ```

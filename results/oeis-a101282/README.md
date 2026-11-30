@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A101282, https://oeis.org/A1012
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A101282: Triangle read by rows: T(n,k) is the number of Schroeder paths of length 2n and having k valleys.. Left to Solve, problem oeis-a101282. https://github.com/Volkopat/math/tree/main/results/oeis-a101282 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A101282: Triangle read by rows: T(n,k) is the number of Schroeder paths of length 2n and having k valleys.. Left to Solve, problem oeis-a101282. https://github.com/Volkopat/math/tree/main/results/oeis-a101282 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a101282,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A101282: Triangle read by rows: T(n,k) is the
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a101282},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a101282},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a101282, pull request 35562.}
 }
 ```

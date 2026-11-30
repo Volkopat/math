@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://zenodo.org/records/23426707, https://git
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A364506: Square array read by ascending antidiagonals: T(n,k) = (2*k)!/k! * ( (2*n*k)! * ((2*n+1)*k)! )/( (n*k)!^2 * ((n+1)*k)!^2 ).. Left to Solve, problem oeis-a364506. https://github.com/Volkopat/math/tree/main/results/oeis-a364506 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A364506: Square array read by ascending antidiagonals: T(n,k) = (2*k)!/k! * ( (2*n*k)! * ((2*n+1)*k)! )/( (n*k)!^2 * ((n+1)*k)!^2 ).. Left to Solve, problem oeis-a364506. https://github.com/Volkopat/math/tree/main/results/oeis-a364506 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a364506,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A364506: Square array read by ascending antid
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a364506},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a364506},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a364506, pull request 24064.}
 }
 ```

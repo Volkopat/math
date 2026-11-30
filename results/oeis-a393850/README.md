@@ -45,7 +45,7 @@ Evidence cited by the reviewer: https://oeis.org/A393850, https://oeis.org/A3938
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A393850: G.f. A(x) satisfies: [x^n] A(x)^(n+1) = n*(n+1) * [x^(n-1)] A(x)^(n+1) for n >= 1 with A'(0) = 1.. Left to Solve, problem oeis-a393850. https://github.com/Volkopat/math/tree/main/results/oeis-a393850 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A393850: G.f. A(x) satisfies: [x^n] A(x)^(n+1) = n*(n+1) * [x^(n-1)] A(x)^(n+1) for n >= 1 with A'(0) = 1.. Left to Solve, problem oeis-a393850. https://github.com/Volkopat/math/tree/main/results/oeis-a393850 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a393850,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: A393850: G.f. A(x) satisfies: [x^n] A(x)^(n+1
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a393850},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a393850},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a393850, pull request 32017.}
 }
 ```

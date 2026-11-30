@@ -30,7 +30,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A007223: Number of distinct perforation patterns for deriving (v,b) = (n+2,n) punctured convolutional codes from (2,1).. Left to Solve, problem oeis-a007223. https://github.com/Volkopat/math/tree/main/results/oeis-a007223 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A007223: Number of distinct perforation patterns for deriving (v,b) = (n+2,n) punctured convolutional codes from (2,1).. Left to Solve, problem oeis-a007223. https://github.com/Volkopat/math/tree/main/results/oeis-a007223 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a007223,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A007223: Number of distinct perforation patte
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a007223},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a007223},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a007223, pull request 82768.}
 }
 ```

@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A014307, https://mathoverflow.n
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A014307: Expansion of the e.g.f. sqrt(exp(x) / (2 - exp(x))).. Left to Solve, problem oeis-a014307. https://github.com/Volkopat/math/tree/main/results/oeis-a014307 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A014307: Expansion of the e.g.f. sqrt(exp(x) / (2 - exp(x))).. Left to Solve, problem oeis-a014307. https://github.com/Volkopat/math/tree/main/results/oeis-a014307 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a014307,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A014307: Expansion of the e.g.f. sqrt(exp(x) 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a014307},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a014307},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a014307, pull request 34807.}
 }
 ```

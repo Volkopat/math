@@ -45,7 +45,7 @@ Evidence cited by the reviewer: https://oeis.org/A234789, https://oeis.org/A2347
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A234789: Number of (n+1) X (1+1) 0..3 arrays with each 2 X 2 subblock having the number of clockwise edge increases less than or equal to t. Left to Solve, problem oeis-a234789. https://github.com/Volkopat/math/tree/main/results/oeis-a234789 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A234789: Number of (n+1) X (1+1) 0..3 arrays with each 2 X 2 subblock having the number of clockwise edge increases less than or equal to t. Left to Solve, problem oeis-a234789. https://github.com/Volkopat/math/tree/main/results/oeis-a234789 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a234789,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: A234789: Number of (n+1) X (1+1) 0..3 arrays 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a234789},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a234789},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a234789, pull request 28670.}
 }
 ```

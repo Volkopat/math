@@ -37,7 +37,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A129509: G.f.: (1+x+x^2-sqrt(1+2x+3x^2-2x^3+x^4))/2.. Left to Solve, problem oeis-a129509. https://github.com/Volkopat/math/tree/main/results/oeis-a129509 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A129509: G.f.: (1+x+x^2-sqrt(1+2x+3x^2-2x^3+x^4))/2.. Left to Solve, problem oeis-a129509. https://github.com/Volkopat/math/tree/main/results/oeis-a129509 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a129509,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A129509: G.f.: (1+x+x^2-sqrt(1+2x+3x^2-2x^3+x
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a129509},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a129509},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a129509, pull request 41257.}
 }
 ```

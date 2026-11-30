@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A393866, https://oeis.org/A3938
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A393866: G.f. A(x) satisfies [x^n] A(x)^prime(n) = prime(n) * [x^(n-1)] A(x)^prime(n) for n >= 1.. Left to Solve, problem oeis-a393866. https://github.com/Volkopat/math/tree/main/results/oeis-a393866 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A393866: G.f. A(x) satisfies [x^n] A(x)^prime(n) = prime(n) * [x^(n-1)] A(x)^prime(n) for n >= 1.. Left to Solve, problem oeis-a393866. https://github.com/Volkopat/math/tree/main/results/oeis-a393866 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a393866,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A393866: G.f. A(x) satisfies [x^n] A(x)^prime
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a393866},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a393866},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a393866, pull request 29906.}
 }
 ```

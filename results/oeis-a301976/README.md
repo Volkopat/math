@@ -37,7 +37,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A301976: Number of no-leaf subgraphs of the 3 X n grid.. Left to Solve, problem oeis-a301976. https://github.com/Volkopat/math/tree/main/results/oeis-a301976 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A301976: Number of no-leaf subgraphs of the 3 X n grid.. Left to Solve, problem oeis-a301976. https://github.com/Volkopat/math/tree/main/results/oeis-a301976 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a301976,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A301976: Number of no-leaf subgraphs of the 3
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a301976},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a301976},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a301976, pull request 27212.}
 }
 ```

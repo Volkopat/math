@@ -30,7 +30,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A320416: G.f.: exp( Sum{n>=1} sigma2(n)*sigma3(n)/sigma(n) * x^n / n ), where sigma{k}(n) equals the sum of the k-th powers of the divisors. Left to Solve, problem oeis-a320416. https://github.com/Volkopat/math/tree/main/results/oeis-a320416 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A320416: G.f.: exp( Sum{n>=1} sigma2(n)*sigma3(n)/sigma(n) * x^n / n ), where sigma{k}(n) equals the sum of the k-th powers of the divisors. Left to Solve, problem oeis-a320416. https://github.com/Volkopat/math/tree/main/results/oeis-a320416 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a320416,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A320416: G.f.: exp( Sum{n>=1} sigma2(n)*sigma
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a320416},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a320416},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a320416, pull request 41114.}
 }
 ```

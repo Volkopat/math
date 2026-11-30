@@ -22,7 +22,7 @@
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Step H2 of Erdős Problem 384. Left to Solve, problem Erdos384.erdos_384.R1.H2. https://github.com/Volkopat/math/tree/main/results/Erdos384.erdos_384.R1.H2 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Step H2 of Erdős Problem 384. Left to Solve, problem Erdos384.erdos_384.R1.H2. https://github.com/Volkopat/math/tree/main/results/Erdos384.erdos_384.R1.H2 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_erdos384_erdos_384_r1_h2,
@@ -31,6 +31,7 @@ D. Patil (2026). Lean 4 proof for: Step H2 of Erdős Problem 384. Left to Solve,
   year         = {2026},
   howpublished = {Left to Solve, problem Erdos384.erdos\_384.R1.H2},
   url          = {https://github.com/Volkopat/math/tree/main/results/Erdos384.erdos_384.R1.H2},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Erdos384.erdos\_384.R1.H2, pull request 12745.}
 }
 ```

@@ -47,7 +47,7 @@ Evidence cited by the reviewer: https://oeis.org/A344198, https://github.com/lef
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A344198: Numbers m > 9 such that x^m + x^9 + 1 is irreducible over GF(2) while x^m + x^9 + x^6 + x^3 + 1 = x^m + (x^3 + 1)^3 is not.. Left to Solve, problem oeis-a344198. https://github.com/Volkopat/math/tree/main/results/oeis-a344198 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A344198: Numbers m > 9 such that x^m + x^9 + 1 is irreducible over GF(2) while x^m + x^9 + x^6 + x^3 + 1 = x^m + (x^3 + 1)^3 is not.. Left to Solve, problem oeis-a344198. https://github.com/Volkopat/math/tree/main/results/oeis-a344198 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a344198,
@@ -56,6 +56,7 @@ D. Patil (2026). Lean 4 proof for: A344198: Numbers m > 9 such that x^m + x^9 + 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a344198},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a344198},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a344198, pull request 24351.}
 }
 ```

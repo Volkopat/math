@@ -29,7 +29,7 @@ theorem main : ∀ n : ℕ, 1 ≤ n → a n = Nat.floor (((n : ℝ) + 1 / 2) * R
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A175406: The greatest integer k such that (1+1/n)^k <= 2.. Left to Solve, problem oeis-a175406. https://github.com/Volkopat/math/tree/main/results/oeis-a175406 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A175406: The greatest integer k such that (1+1/n)^k <= 2.. Left to Solve, problem oeis-a175406. https://github.com/Volkopat/math/tree/main/results/oeis-a175406 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a175406,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 disproof for: A175406: The greatest integer k such that 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a175406},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a175406},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a175406, pull request 23601.}
 }
 ```

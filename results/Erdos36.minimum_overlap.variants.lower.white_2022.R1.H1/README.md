@@ -24,7 +24,7 @@
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Step H1 of Erdős Problem 36 — white 2022. Left to Solve, problem Erdos36.minimum_overlap.variants.lower.white_2022.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos36.minimum_overlap.variants.lower.white_2022.R1.H1 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Step H1 of Erdős Problem 36 — white 2022. Left to Solve, problem Erdos36.minimum_overlap.variants.lower.white_2022.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos36.minimum_overlap.variants.lower.white_2022.R1.H1 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_erdos36_minimum_overlap_variants_lower_white_2022_r1_h1,
@@ -33,6 +33,7 @@ D. Patil (2026). Lean 4 proof for: Step H1 of Erdős Problem 36 — white 2022. 
   year         = {2026},
   howpublished = {Left to Solve, problem Erdos36.minimum\_overlap.variants.lower.white\_2022.R1.H1},
   url          = {https://github.com/Volkopat/math/tree/main/results/Erdos36.minimum_overlap.variants.lower.white_2022.R1.H1},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Erdos36.minimum\_overlap.variants.lower.white\_2022.R1.H1, pull request 12280.}
 }
 ```

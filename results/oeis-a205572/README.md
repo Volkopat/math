@@ -44,7 +44,7 @@ Evidence cited by the reviewer: https://oeis.org/A205572, https://oeis.org/A2055
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A205572: E.g.f.: 1/(cos(x) - sinh(x)).. Left to Solve, problem oeis-a205572. https://github.com/Volkopat/math/tree/main/results/oeis-a205572 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A205572: E.g.f.: 1/(cos(x) - sinh(x)).. Left to Solve, problem oeis-a205572. https://github.com/Volkopat/math/tree/main/results/oeis-a205572 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a205572,
@@ -53,6 +53,7 @@ D. Patil (2026). Lean 4 proof for: A205572: E.g.f.: 1/(cos(x) - sinh(x)).. Left 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a205572},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a205572},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a205572, pull request 31235.}
 }
 ```

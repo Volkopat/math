@@ -52,7 +52,7 @@ Evidence cited by the reviewer: https://oeis.org/A123516, https://oeis.org/A1235
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A123516: Triangle read by rows: T(n,k) = (-1)^k * n! * 2^(n-2*k) * binomial(n,k) * binomial(2*k,k) (0<=k<=n).. Left to Solve, problem oeis-a123516. https://github.com/Volkopat/math/tree/main/results/oeis-a123516 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A123516: Triangle read by rows: T(n,k) = (-1)^k * n! * 2^(n-2*k) * binomial(n,k) * binomial(2*k,k) (0<=k<=n).. Left to Solve, problem oeis-a123516. https://github.com/Volkopat/math/tree/main/results/oeis-a123516 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a123516,
@@ -61,6 +61,7 @@ D. Patil (2026). Lean 4 proof for: A123516: Triangle read by rows: T(n,k) = (-1)
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a123516},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a123516},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a123516, pull request 24930.}
 }
 ```

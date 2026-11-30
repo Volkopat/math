@@ -33,7 +33,7 @@ Evidence cited by the reviewer: https://math.stackexchange.com/questions/2692080
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: Conjecture over this series, and its generalisation. Left to Solve, problem mse-2692080. https://github.com/Volkopat/math/tree/main/results/mse-2692080 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: Conjecture over this series, and its generalisation. Left to Solve, problem mse-2692080. https://github.com/Volkopat/math/tree/main/results/mse-2692080 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_mse_2692080,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 disproof for: Conjecture over this series, and its gener
   year         = {2026},
   howpublished = {Left to Solve, problem mse-2692080},
   url          = {https://github.com/Volkopat/math/tree/main/results/mse-2692080},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem mse-2692080, pull request 31487.}
 }
 ```

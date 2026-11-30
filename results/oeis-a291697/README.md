@@ -29,7 +29,7 @@ theorem main : ∀ p : ℕ, p.Prime → 5 ≤ p → ((p : ℤ) ^ 3) ∣ (a p - (
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A291697: a(n) = [x^n] Product_{k>=0} ((1 + x^(2*k+1))/(1 - x^(2*k+1)))^n.. Left to Solve, problem oeis-a291697. https://github.com/Volkopat/math/tree/main/results/oeis-a291697 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A291697: a(n) = [x^n] Product_{k>=0} ((1 + x^(2*k+1))/(1 - x^(2*k+1)))^n.. Left to Solve, problem oeis-a291697. https://github.com/Volkopat/math/tree/main/results/oeis-a291697 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a291697,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 proof for: A291697: a(n) = [x^n] Product_{k>=0} ((1 + x^
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a291697},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a291697},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a291697, pull request 14928.}
 }
 ```

@@ -29,7 +29,7 @@ theorem main : ∀ S : Finset (ℝ × ℝ × ℝ), IsIsoscelesSet3 S → S.card 
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A175769: Maximum cardinality of isosceles sets in E^n.. Left to Solve, problem oeis-a175769. https://github.com/Volkopat/math/tree/main/results/oeis-a175769 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A175769: Maximum cardinality of isosceles sets in E^n.. Left to Solve, problem oeis-a175769. https://github.com/Volkopat/math/tree/main/results/oeis-a175769 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a175769,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 disproof for: A175769: Maximum cardinality of isosceles 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a175769},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a175769},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a175769, pull request 26737.}
 }
 ```

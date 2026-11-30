@@ -40,7 +40,7 @@ Evidence cited by the reviewer: https://oeis.org/A224666, https://oeis.org/A2246
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A224666: Number of 4 X 4 0..n matrices with each 2 X 2 subblock idempotent.. Left to Solve, problem oeis-a224666. https://github.com/Volkopat/math/tree/main/results/oeis-a224666 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A224666: Number of 4 X 4 0..n matrices with each 2 X 2 subblock idempotent.. Left to Solve, problem oeis-a224666. https://github.com/Volkopat/math/tree/main/results/oeis-a224666 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a224666,
@@ -49,6 +49,7 @@ D. Patil (2026). Lean 4 proof for: A224666: Number of 4 X 4 0..n matrices with e
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a224666},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a224666},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a224666, pull request 30186.}
 }
 ```

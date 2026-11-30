@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A008368: Number of orbits on points that are at n steps from the origin in the f.c.c. lattice.. Left to Solve, problem oeis-a008368. https://github.com/Volkopat/math/tree/main/results/oeis-a008368 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A008368: Number of orbits on points that are at n steps from the origin in the f.c.c. lattice.. Left to Solve, problem oeis-a008368. https://github.com/Volkopat/math/tree/main/results/oeis-a008368 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a008368,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A008368: Number of orbits on points that are 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a008368},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a008368},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a008368, pull request 26728.}
 }
 ```

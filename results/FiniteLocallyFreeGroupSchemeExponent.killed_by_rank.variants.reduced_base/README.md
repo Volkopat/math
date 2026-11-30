@@ -31,7 +31,7 @@ theorem killed_by_rank.variants.reduced_base (n : ℕ+) (R : Type*) [CommRing R]
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Is a finite locally free group scheme killed by its order? — reduced base. Left to Solve, problem FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base. https://github.com/Volkopat/math/tree/main/results/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Is a finite locally free group scheme killed by its order? — reduced base. Left to Solve, problem FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base. https://github.com/Volkopat/math/tree/main/results/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_finitelocallyfreegroupschemeexponent_killed_by_rank_variants_reduced_base,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: Is a finite locally free group scheme killed 
   year         = {2026},
   howpublished = {Left to Solve, problem FiniteLocallyFreeGroupSchemeExponent.killed\_by\_rank.variants.reduced\_base},
   url          = {https://github.com/Volkopat/math/tree/main/results/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem FiniteLocallyFreeGroupSchemeExponent.killed\_by\_rank.variants.reduced\_base, pull request 4381.}
 }
 ```

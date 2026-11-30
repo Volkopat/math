@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://arxiv.org/abs/1911.00555
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: The Power Graph of a Torsion-Free Group of Nilpotency Class $2$. Left to Solve, problem arxiv-1911.00555. https://github.com/Volkopat/math/tree/main/results/arxiv-1911.00555 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: The Power Graph of a Torsion-Free Group of Nilpotency Class $2$. Left to Solve, problem arxiv-1911.00555. https://github.com/Volkopat/math/tree/main/results/arxiv-1911.00555 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_1911_00555,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 proof for: The Power Graph of a Torsion-Free Group of Ni
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-1911.00555},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-1911.00555},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-1911.00555, pull request 32786.}
 }
 ```

@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A383505: Least integer k >= 0 such that binomial(k*n,k+1) = -1 mod n, or -1 if no such integer exists.. Left to Solve, problem oeis-a383505. https://github.com/Volkopat/math/tree/main/results/oeis-a383505 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A383505: Least integer k >= 0 such that binomial(k*n,k+1) = -1 mod n, or -1 if no such integer exists.. Left to Solve, problem oeis-a383505. https://github.com/Volkopat/math/tree/main/results/oeis-a383505 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a383505,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A383505: Least integer k >= 0 such that binom
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a383505},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a383505},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a383505, pull request 37474.}
 }
 ```

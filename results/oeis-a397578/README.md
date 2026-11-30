@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A397578, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A397578: a(n) is the least k such that sigma(k) > sigma(k-1)*n and sigma(k) > sigma(k+1)*n, where sigma(k) = A000203(k) is sum of divisors. Left to Solve, problem oeis-a397578. https://github.com/Volkopat/math/tree/main/results/oeis-a397578 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A397578: a(n) is the least k such that sigma(k) > sigma(k-1)*n and sigma(k) > sigma(k+1)*n, where sigma(k) = A000203(k) is sum of divisors. Left to Solve, problem oeis-a397578. https://github.com/Volkopat/math/tree/main/results/oeis-a397578 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a397578,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A397578: a(n) is the least k such that sigma(
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a397578},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a397578},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a397578, pull request 24216.}
 }
 ```

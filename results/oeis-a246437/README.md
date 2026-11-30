@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A246437, https://github.com/rba
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A246437: Expansion of (1/2)*(1/(x+1)+1/(sqrt(-3*x^2-2*x+1))).. Left to Solve, problem oeis-a246437. https://github.com/Volkopat/math/tree/main/results/oeis-a246437 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A246437: Expansion of (1/2)*(1/(x+1)+1/(sqrt(-3*x^2-2*x+1))).. Left to Solve, problem oeis-a246437. https://github.com/Volkopat/math/tree/main/results/oeis-a246437 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a246437,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A246437: Expansion of (1/2)*(1/(x+1)+1/(sqrt(
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a246437},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a246437},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a246437, pull request 31248.}
 }
 ```

@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://github.com/the-omega-institute/trureturi
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A378578: G.f. A(x) equals the series obtained by removing all factors of 3 from the coefficients in 1 + x*A(x)^3.. Left to Solve, problem oeis-a378578. https://github.com/Volkopat/math/tree/main/results/oeis-a378578 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A378578: G.f. A(x) equals the series obtained by removing all factors of 3 from the coefficients in 1 + x*A(x)^3.. Left to Solve, problem oeis-a378578. https://github.com/Volkopat/math/tree/main/results/oeis-a378578 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a378578,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A378578: G.f. A(x) equals the series obtained
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a378578},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a378578},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a378578, pull request 34687.}
 }
 ```

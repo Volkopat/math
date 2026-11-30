@@ -30,7 +30,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A346509: Number of positive integers with n digits that are the product of two integers greater than 1 and ending with 1.. Left to Solve, problem oeis-a346509. https://github.com/Volkopat/math/tree/main/results/oeis-a346509 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A346509: Number of positive integers with n digits that are the product of two integers greater than 1 and ending with 1.. Left to Solve, problem oeis-a346509. https://github.com/Volkopat/math/tree/main/results/oeis-a346509 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a346509,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A346509: Number of positive integers with n d
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a346509},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a346509},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a346509, pull request 35642.}
 }
 ```

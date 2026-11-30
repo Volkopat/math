@@ -40,7 +40,7 @@ Evidence cited by the reviewer: https://arxiv.org/abs/2601.03293, https://arxiv.
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: Parity-Dependent Real-Rootedness in Independence Polynomials of Generalized Petersen Graphs. Left to Solve, problem arxiv-2601.03293. https://github.com/Volkopat/math/tree/main/results/arxiv-2601.03293 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: Parity-Dependent Real-Rootedness in Independence Polynomials of Generalized Petersen Graphs. Left to Solve, problem arxiv-2601.03293. https://github.com/Volkopat/math/tree/main/results/arxiv-2601.03293 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2601_03293,
@@ -49,6 +49,7 @@ D. Patil (2026). Lean 4 disproof for: Parity-Dependent Real-Rootedness in Indepe
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2601.03293},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2601.03293},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2601.03293, pull request 34522.}
 }
 ```

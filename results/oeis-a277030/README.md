@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A277030: Smallest m such that b^phi(n) == b^m (mod n) for every integer b, where phi(n) = A000010(n).. Left to Solve, problem oeis-a277030. https://github.com/Volkopat/math/tree/main/results/oeis-a277030 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A277030: Smallest m such that b^phi(n) == b^m (mod n) for every integer b, where phi(n) = A000010(n).. Left to Solve, problem oeis-a277030. https://github.com/Volkopat/math/tree/main/results/oeis-a277030 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a277030,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A277030: Smallest m such that b^phi(n) == b^m
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a277030},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a277030},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a277030, pull request 65726.}
 }
 ```

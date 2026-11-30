@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A119259: Central terms of the triangle in A119258.. Left to Solve, problem oeis-a119259. https://github.com/Volkopat/math/tree/main/results/oeis-a119259 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A119259: Central terms of the triangle in A119258.. Left to Solve, problem oeis-a119259. https://github.com/Volkopat/math/tree/main/results/oeis-a119259 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a119259,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A119259: Central terms of the triangle in A11
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a119259},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a119259},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a119259, pull request 26185.}
 }
 ```

@@ -35,7 +35,7 @@ theorem lovasz_conjecture.variants.babai
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Babai (1979): long cycles in vertex-transitive graphs.. Left to Solve, problem LovaszConjecture.lovasz_conjecture.variants.babai. https://github.com/Volkopat/math/tree/main/results/LovaszConjecture.lovasz_conjecture.variants.babai (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Babai (1979): long cycles in vertex-transitive graphs.. Left to Solve, problem LovaszConjecture.lovasz_conjecture.variants.babai. https://github.com/Volkopat/math/tree/main/results/LovaszConjecture.lovasz_conjecture.variants.babai . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_lovaszconjecture_lovasz_conjecture_variants_babai,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: Babai (1979): long cycles in vertex-transitiv
   year         = {2026},
   howpublished = {Left to Solve, problem LovaszConjecture.lovasz\_conjecture.variants.babai},
   url          = {https://github.com/Volkopat/math/tree/main/results/LovaszConjecture.lovasz_conjecture.variants.babai},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem LovaszConjecture.lovasz\_conjecture.variants.babai, pull request 4047.}
 }
 ```

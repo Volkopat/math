@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A226866: Number of n X 2 (-1,0,1) arrays of determinants of 2 X 2 subblocks of some (n+1) X 3 binary array with rows and columns of the lat. Left to Solve, problem oeis-a226866. https://github.com/Volkopat/math/tree/main/results/oeis-a226866 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A226866: Number of n X 2 (-1,0,1) arrays of determinants of 2 X 2 subblocks of some (n+1) X 3 binary array with rows and columns of the lat. Left to Solve, problem oeis-a226866. https://github.com/Volkopat/math/tree/main/results/oeis-a226866 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a226866,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A226866: Number of n X 2 (-1,0,1) arrays of d
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a226866},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a226866},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a226866, pull request 36549.}
 }
 ```

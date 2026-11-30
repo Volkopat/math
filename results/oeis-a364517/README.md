@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A364517, https://github.com/rba
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A364517: a(n) = (5/7) * (9*n)!*(7*n/2)!^2/((9*n/2)!*(7*n)!*(5*n/2)!*n!^2) for n >= 1, with a(0) = 1.. Left to Solve, problem oeis-a364517. https://github.com/Volkopat/math/tree/main/results/oeis-a364517 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A364517: a(n) = (5/7) * (9*n)!*(7*n/2)!^2/((9*n/2)!*(7*n)!*(5*n/2)!*n!^2) for n >= 1, with a(0) = 1.. Left to Solve, problem oeis-a364517. https://github.com/Volkopat/math/tree/main/results/oeis-a364517 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a364517,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A364517: a(n) = (5/7) * (9*n)!*(7*n/2)!^2/((9
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a364517},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a364517},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a364517, pull request 36340.}
 }
 ```

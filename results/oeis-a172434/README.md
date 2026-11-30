@@ -40,7 +40,7 @@ Evidence cited by the reviewer: https://oeis.org/A172434, https://oeis.org/A1410
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A172434: G.f.: Sum{n>=0} a(n)*x^n/n!^4 = [ Sum{n>=0} x^n/n!^4 ]^3.. Left to Solve, problem oeis-a172434. https://github.com/Volkopat/math/tree/main/results/oeis-a172434 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A172434: G.f.: Sum{n>=0} a(n)*x^n/n!^4 = [ Sum{n>=0} x^n/n!^4 ]^3.. Left to Solve, problem oeis-a172434. https://github.com/Volkopat/math/tree/main/results/oeis-a172434 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a172434,
@@ -49,6 +49,7 @@ D. Patil (2026). Lean 4 proof for: A172434: G.f.: Sum{n>=0} a(n)*x^n/n!^4 = [ Su
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a172434},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a172434},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a172434, pull request 26243.}
 }
 ```

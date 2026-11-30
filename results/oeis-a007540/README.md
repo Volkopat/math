@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A007540, https://doi.org/10.100
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A007540: Wilson primes: primes p such that (p-1)! == -1 (mod p^2).. Left to Solve, problem oeis-a007540. https://github.com/Volkopat/math/tree/main/results/oeis-a007540 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A007540: Wilson primes: primes p such that (p-1)! == -1 (mod p^2).. Left to Solve, problem oeis-a007540. https://github.com/Volkopat/math/tree/main/results/oeis-a007540 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a007540,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A007540: Wilson primes: primes p such that (p
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a007540},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a007540},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a007540, pull request 28231.}
 }
 ```

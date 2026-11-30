@@ -25,7 +25,7 @@
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Step H1 of Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2. Left to Solve, problem Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Step H1 of Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2. Left to Solve, problem Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_erdos64_erdos_64_r1_h1_r1_h1_r1_h2_r2_h1_r1_h2_r1_h1,
@@ -34,6 +34,7 @@ D. Patil (2026). Lean 4 proof for: Step H1 of Erdos64.erdos_64.R1.H1.R1.H1.R1.H2
   year         = {2026},
   howpublished = {Left to Solve, problem Erdos64.erdos\_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1},
   url          = {https://github.com/Volkopat/math/tree/main/results/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Erdos64.erdos\_64.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H1, pull request 12281.}
 }
 ```

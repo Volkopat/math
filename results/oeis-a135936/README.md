@@ -33,7 +33,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A135936: Irregular triangle read by rows: row n gives coefficients of Boubaker polynomial B_n(x) in order of decreasing exponents (another. Left to Solve, problem oeis-a135936. https://github.com/Volkopat/math/tree/main/results/oeis-a135936 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A135936: Irregular triangle read by rows: row n gives coefficients of Boubaker polynomial B_n(x) in order of decreasing exponents (another. Left to Solve, problem oeis-a135936. https://github.com/Volkopat/math/tree/main/results/oeis-a135936 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a135936,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 proof for: A135936: Irregular triangle read by rows: row
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a135936},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a135936},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a135936, pull request 64790.}
 }
 ```

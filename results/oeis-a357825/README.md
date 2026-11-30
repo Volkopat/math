@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A357825, https://oeis.org/A3578
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A357825: Total number of n-tuples of semi-Dyck paths from (0,0) to (n,n-2*j) for j = 0..floor(n/2).. Left to Solve, problem oeis-a357825. https://github.com/Volkopat/math/tree/main/results/oeis-a357825 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A357825: Total number of n-tuples of semi-Dyck paths from (0,0) to (n,n-2*j) for j = 0..floor(n/2).. Left to Solve, problem oeis-a357825. https://github.com/Volkopat/math/tree/main/results/oeis-a357825 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a357825,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A357825: Total number of n-tuples of semi-Dyc
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a357825},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a357825},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a357825, pull request 15780.}
 }
 ```

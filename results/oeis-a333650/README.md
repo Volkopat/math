@@ -33,7 +33,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A333650: Triangle read by rows: T(n,k) gives the number of domino towers of height k consisting of n bricks.. Left to Solve, problem oeis-a333650. https://github.com/Volkopat/math/tree/main/results/oeis-a333650 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A333650: Triangle read by rows: T(n,k) gives the number of domino towers of height k consisting of n bricks.. Left to Solve, problem oeis-a333650. https://github.com/Volkopat/math/tree/main/results/oeis-a333650 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a333650,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 proof for: A333650: Triangle read by rows: T(n,k) gives 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a333650},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a333650},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a333650, pull request 83841.}
 }
 ```

@@ -35,7 +35,7 @@ Evidence cited by the reviewer: https://oeis.org/A326578, https://doi.org/10.109
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A326578: a(n) = n^2*denominator(n*Bernoulli(n-1))/denominator(Bernoulli(n-1)) = n*A326478(n).. Left to Solve, problem oeis-a326578. https://github.com/Volkopat/math/tree/main/results/oeis-a326578 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A326578: a(n) = n^2*denominator(n*Bernoulli(n-1))/denominator(Bernoulli(n-1)) = n*A326478(n).. Left to Solve, problem oeis-a326578. https://github.com/Volkopat/math/tree/main/results/oeis-a326578 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a326578,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: A326578: a(n) = n^2*denominator(n*Bernoulli(n
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a326578},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a326578},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a326578, pull request 24453.}
 }
 ```

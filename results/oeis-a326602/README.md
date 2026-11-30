@@ -43,7 +43,7 @@ Evidence cited by the reviewer: https://oeis.org/A326602, origin/main 6fd10cfbb2
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A326602: G.f.: Sum_{n>=0} (x^(2*n-1) + 1)^n * x^n / (1 + x^(2*n+1))^(n+1), an even function.. Left to Solve, problem oeis-a326602. https://github.com/Volkopat/math/tree/main/results/oeis-a326602 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A326602: G.f.: Sum_{n>=0} (x^(2*n-1) + 1)^n * x^n / (1 + x^(2*n+1))^(n+1), an even function.. Left to Solve, problem oeis-a326602. https://github.com/Volkopat/math/tree/main/results/oeis-a326602 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a326602,
@@ -52,6 +52,7 @@ D. Patil (2026). Lean 4 proof for: A326602: G.f.: Sum_{n>=0} (x^(2*n-1) + 1)^n *
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a326602},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a326602},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a326602, pull request 30747.}
 }
 ```

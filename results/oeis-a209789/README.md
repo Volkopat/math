@@ -44,7 +44,7 @@ Evidence cited by the reviewer: https://oeis.org/A209789, https://oeis.org/A2097
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A209789: Half the number of (n+1) X 2 0..2 arrays with every 2 X 2 subblock having exactly one duplicate clockwise edge difference.. Left to Solve, problem oeis-a209789. https://github.com/Volkopat/math/tree/main/results/oeis-a209789 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A209789: Half the number of (n+1) X 2 0..2 arrays with every 2 X 2 subblock having exactly one duplicate clockwise edge difference.. Left to Solve, problem oeis-a209789. https://github.com/Volkopat/math/tree/main/results/oeis-a209789 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a209789,
@@ -53,6 +53,7 @@ D. Patil (2026). Lean 4 proof for: A209789: Half the number of (n+1) X 2 0..2 ar
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a209789},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a209789},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a209789, pull request 27684.}
 }
 ```

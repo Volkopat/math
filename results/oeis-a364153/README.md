@@ -29,7 +29,7 @@ theorem main : ∃ C : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → a n < C * n
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A364153: a(n) is the smallest positive integer such that from the set {1, 2, ..., a(n)} one can choose a sequence (s(1), s(2), ..., s(n)) i. Left to Solve, problem oeis-a364153. https://github.com/Volkopat/math/tree/main/results/oeis-a364153 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A364153: a(n) is the smallest positive integer such that from the set {1, 2, ..., a(n)} one can choose a sequence (s(1), s(2), ..., s(n)) i. Left to Solve, problem oeis-a364153. https://github.com/Volkopat/math/tree/main/results/oeis-a364153 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a364153,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 proof for: A364153: a(n) is the smallest positive intege
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a364153},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a364153},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a364153, pull request 24058.}
 }
 ```

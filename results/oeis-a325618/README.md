@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A325618, https://oeis.org/A3256
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A325618: Numbers m such that there exists an integer partition of m whose reciprocal factorial sum is 1.. Left to Solve, problem oeis-a325618. https://github.com/Volkopat/math/tree/main/results/oeis-a325618 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A325618: Numbers m such that there exists an integer partition of m whose reciprocal factorial sum is 1.. Left to Solve, problem oeis-a325618. https://github.com/Volkopat/math/tree/main/results/oeis-a325618 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a325618,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A325618: Numbers m such that there exists an 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a325618},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a325618},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a325618, pull request 30803.}
 }
 ```

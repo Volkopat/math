@@ -33,7 +33,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A123120: Numbers k>0 such that m+k is not the sum of m nonzero squares for any m>5.. Left to Solve, problem oeis-a123120. https://github.com/Volkopat/math/tree/main/results/oeis-a123120 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A123120: Numbers k>0 such that m+k is not the sum of m nonzero squares for any m>5.. Left to Solve, problem oeis-a123120. https://github.com/Volkopat/math/tree/main/results/oeis-a123120 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a123120,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 proof for: A123120: Numbers k>0 such that m+k is not the
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a123120},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a123120},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a123120, pull request 82873.}
 }
 ```

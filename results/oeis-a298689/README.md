@@ -40,7 +40,7 @@ Evidence cited by the reviewer: https://oeis.org/A298689, https://oeis.org/A2986
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A298689: G.f. A(x) satisfies: A(x) = Sum_{n>=0} binomial( n^2, n) * x^n / A(x)^( n^2 ).. Left to Solve, problem oeis-a298689. https://github.com/Volkopat/math/tree/main/results/oeis-a298689 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A298689: G.f. A(x) satisfies: A(x) = Sum_{n>=0} binomial( n^2, n) * x^n / A(x)^( n^2 ).. Left to Solve, problem oeis-a298689. https://github.com/Volkopat/math/tree/main/results/oeis-a298689 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a298689,
@@ -49,6 +49,7 @@ D. Patil (2026). Lean 4 proof for: A298689: G.f. A(x) satisfies: A(x) = Sum_{n>=
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a298689},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a298689},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a298689, pull request 31477.}
 }
 ```

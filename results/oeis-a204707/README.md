@@ -44,7 +44,7 @@ Evidence cited by the reviewer: https://oeis.org/A204707, https://oeis.org/A2047
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A204707: Number of (n+1) X 3 0..1 arrays with the permanents of all 2 X 2 subblocks equal and nonzero.. Left to Solve, problem oeis-a204707. https://github.com/Volkopat/math/tree/main/results/oeis-a204707 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A204707: Number of (n+1) X 3 0..1 arrays with the permanents of all 2 X 2 subblocks equal and nonzero.. Left to Solve, problem oeis-a204707. https://github.com/Volkopat/math/tree/main/results/oeis-a204707 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a204707,
@@ -53,6 +53,7 @@ D. Patil (2026). Lean 4 proof for: A204707: Number of (n+1) X 3 0..1 arrays with
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a204707},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a204707},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a204707, pull request 27693.}
 }
 ```

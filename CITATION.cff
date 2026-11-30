@@ -13,6 +13,14 @@ date-released: 2026-11-30
 license: Apache-2.0
 repository-code: "https://github.com/Volkopat/math"
 url: "https://github.com/Volkopat/math"
+doi: 10.5281/zenodo.24698700
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24698700
+    description: "Concept DOI (all versions) on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24698701
+    description: "Version v2026.11.30 on Zenodo"
 keywords:
   - Lean 4
   - Mathlib

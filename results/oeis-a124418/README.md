@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A124418, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A124418: Triangle read by rows: T(n,k) is the number of partitions of the set {1,2,...,n} having exactly k blocks that contain both odd and. Left to Solve, problem oeis-a124418. https://github.com/Volkopat/math/tree/main/results/oeis-a124418 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A124418: Triangle read by rows: T(n,k) is the number of partitions of the set {1,2,...,n} having exactly k blocks that contain both odd and. Left to Solve, problem oeis-a124418. https://github.com/Volkopat/math/tree/main/results/oeis-a124418 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a124418,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A124418: Triangle read by rows: T(n,k) is the
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a124418},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a124418},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a124418, pull request 37064.}
 }
 ```

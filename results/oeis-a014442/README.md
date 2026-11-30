@@ -31,7 +31,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A014442: Largest prime factor of n^2 + 1.. Left to Solve, problem oeis-a014442. https://github.com/Volkopat/math/tree/main/results/oeis-a014442 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A014442: Largest prime factor of n^2 + 1.. Left to Solve, problem oeis-a014442. https://github.com/Volkopat/math/tree/main/results/oeis-a014442 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a014442,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: A014442: Largest prime factor of n^2 + 1.. Le
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a014442},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a014442},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a014442, pull request 13959.}
 }
 ```

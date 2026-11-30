@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A163138, https://arxiv.org/abs/
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A163138: G.f. satisfies: A(x) = exp( Sum_{n>=1} (2^n + A(x))^n * x^n/n ).. Left to Solve, problem oeis-a163138. https://github.com/Volkopat/math/tree/main/results/oeis-a163138 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A163138: G.f. satisfies: A(x) = exp( Sum_{n>=1} (2^n + A(x))^n * x^n/n ).. Left to Solve, problem oeis-a163138. https://github.com/Volkopat/math/tree/main/results/oeis-a163138 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a163138,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A163138: G.f. satisfies: A(x) = exp( Sum_{n>=
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a163138},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a163138},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a163138, pull request 38979.}
 }
 ```

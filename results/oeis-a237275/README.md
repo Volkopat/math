@@ -29,7 +29,7 @@ theorem main : ∀ n : ℕ, a n % 10 = 2
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A237275: Smallest k divisible by the n-th power of its last decimal digit > 1.. Left to Solve, problem oeis-a237275. https://github.com/Volkopat/math/tree/main/results/oeis-a237275 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A237275: Smallest k divisible by the n-th power of its last decimal digit > 1.. Left to Solve, problem oeis-a237275. https://github.com/Volkopat/math/tree/main/results/oeis-a237275 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a237275,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 proof for: A237275: Smallest k divisible by the n-th pow
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a237275},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a237275},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a237275, pull request 47926.}
 }
 ```

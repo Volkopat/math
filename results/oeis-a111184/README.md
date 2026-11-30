@@ -38,7 +38,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A111184: Triangle T(n,k), 0<=k<=n, read by rows, given by [0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, ...] DELTA [1, 0, 1, 0, 1, 0, 1, 0, 1, 0,. Left to Solve, problem oeis-a111184. https://github.com/Volkopat/math/tree/main/results/oeis-a111184 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A111184: Triangle T(n,k), 0<=k<=n, read by rows, given by [0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, ...] DELTA [1, 0, 1, 0, 1, 0, 1, 0, 1, 0,. Left to Solve, problem oeis-a111184. https://github.com/Volkopat/math/tree/main/results/oeis-a111184 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a111184,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A111184: Triangle T(n,k), 0<=k<=n, read by ro
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a111184},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a111184},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a111184, pull request 36761.}
 }
 ```

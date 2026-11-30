@@ -38,7 +38,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: On the Supremum of Singleton Ratios in Submodular Functions. Left to Solve, problem arxiv-2604.23634. https://github.com/Volkopat/math/tree/main/results/arxiv-2604.23634 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: On the Supremum of Singleton Ratios in Submodular Functions. Left to Solve, problem arxiv-2604.23634. https://github.com/Volkopat/math/tree/main/results/arxiv-2604.23634 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2604_23634,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: On the Supremum of Singleton Ratios in Submod
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2604.23634},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2604.23634},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2604.23634, pull request 54544.}
 }
 ```

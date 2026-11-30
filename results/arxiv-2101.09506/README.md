@@ -50,7 +50,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A note on 2-generated symmetric axial algebras of Monster type. Left to Solve, problem arxiv-2101.09506. https://github.com/Volkopat/math/tree/main/results/arxiv-2101.09506 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A note on 2-generated symmetric axial algebras of Monster type. Left to Solve, problem arxiv-2101.09506. https://github.com/Volkopat/math/tree/main/results/arxiv-2101.09506 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2101_09506,
@@ -59,6 +59,7 @@ D. Patil (2026). Lean 4 proof for: A note on 2-generated symmetric axial algebra
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2101.09506},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2101.09506},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2101.09506, pull request 50686.}
 }
 ```

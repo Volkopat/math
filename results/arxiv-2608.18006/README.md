@@ -47,7 +47,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: The obstruction to intrinsic perturbation for $A$-hypergeometric series. Left to Solve, problem arxiv-2608.18006. https://github.com/Volkopat/math/tree/main/results/arxiv-2608.18006 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: The obstruction to intrinsic perturbation for $A$-hypergeometric series. Left to Solve, problem arxiv-2608.18006. https://github.com/Volkopat/math/tree/main/results/arxiv-2608.18006 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2608_18006,
@@ -56,6 +56,7 @@ D. Patil (2026). Lean 4 proof for: The obstruction to intrinsic perturbation for
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2608.18006},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2608.18006},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2608.18006, pull request 41138.}
 }
 ```

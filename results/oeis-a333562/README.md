@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A333562, https://github.com/rba
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A333562: a(n) = Sum_{j = 0..3*n} binomial(n+j-1,j)*2^j.. Left to Solve, problem oeis-a333562. https://github.com/Volkopat/math/tree/main/results/oeis-a333562 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A333562: a(n) = Sum_{j = 0..3*n} binomial(n+j-1,j)*2^j.. Left to Solve, problem oeis-a333562. https://github.com/Volkopat/math/tree/main/results/oeis-a333562 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a333562,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A333562: a(n) = Sum_{j = 0..3*n} binomial(n+j
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a333562},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a333562},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a333562, pull request 32592.}
 }
 ```

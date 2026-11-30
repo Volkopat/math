@@ -46,7 +46,7 @@ Evidence cited by the reviewer: https://oeis.org/A157308, https://oeis.org/A1555
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A157308: G.f. A(x) satisfies the condition that both A(x) and F(x) = A(x*F(x)) = g.f. of A155585 have zeros for every other coefficient aft. Left to Solve, problem oeis-a157308. https://github.com/Volkopat/math/tree/main/results/oeis-a157308 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A157308: G.f. A(x) satisfies the condition that both A(x) and F(x) = A(x*F(x)) = g.f. of A155585 have zeros for every other coefficient aft. Left to Solve, problem oeis-a157308. https://github.com/Volkopat/math/tree/main/results/oeis-a157308 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a157308,
@@ -55,6 +55,7 @@ D. Patil (2026). Lean 4 proof for: A157308: G.f. A(x) satisfies the condition th
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a157308},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a157308},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a157308, pull request 24232.}
 }
 ```

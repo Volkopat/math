@@ -43,7 +43,7 @@ Evidence cited by the reviewer: https://oeis.org/A193236, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A193236: Expansion of g.f.: ( Sum_{n>=0} (-3)^n*(2*n+1)*x^(n*(n+1)/2) )^(-1/3).. Left to Solve, problem oeis-a193236. https://github.com/Volkopat/math/tree/main/results/oeis-a193236 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A193236: Expansion of g.f.: ( Sum_{n>=0} (-3)^n*(2*n+1)*x^(n*(n+1)/2) )^(-1/3).. Left to Solve, problem oeis-a193236. https://github.com/Volkopat/math/tree/main/results/oeis-a193236 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a193236,
@@ -52,6 +52,7 @@ D. Patil (2026). Lean 4 proof for: A193236: Expansion of g.f.: ( Sum_{n>=0} (-3)
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a193236},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a193236},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a193236, pull request 31084.}
 }
 ```

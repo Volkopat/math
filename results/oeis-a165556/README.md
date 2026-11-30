@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A165556, https://oeis.org/A3255
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A165556: A symmetric version of the Josephus problem read modulo 2.. Left to Solve, problem oeis-a165556. https://github.com/Volkopat/math/tree/main/results/oeis-a165556 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A165556: A symmetric version of the Josephus problem read modulo 2.. Left to Solve, problem oeis-a165556. https://github.com/Volkopat/math/tree/main/results/oeis-a165556 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a165556,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A165556: A symmetric version of the Josephus 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a165556},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a165556},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a165556, pull request 35624.}
 }
 ```

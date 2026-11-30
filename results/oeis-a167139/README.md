@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A167139, https://oeis.org/A1671
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A167139: G.f.: Sum{n>=0} A005649(n)^2 * log(1+x)^n/n! where 1/(1-x)^2 = Sum{n>=0} A005649(n)*log(1+x)^n/n!.. Left to Solve, problem oeis-a167139. https://github.com/Volkopat/math/tree/main/results/oeis-a167139 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A167139: G.f.: Sum{n>=0} A005649(n)^2 * log(1+x)^n/n! where 1/(1-x)^2 = Sum{n>=0} A005649(n)*log(1+x)^n/n!.. Left to Solve, problem oeis-a167139. https://github.com/Volkopat/math/tree/main/results/oeis-a167139 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a167139,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A167139: G.f.: Sum{n>=0} A005649(n)^2 * log(1
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a167139},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a167139},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a167139, pull request 39739.}
 }
 ```

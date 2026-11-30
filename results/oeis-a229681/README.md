@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A229681, https://oeis.org/A2296
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A229681: Number of defective 3-colorings of an n X 4 0..2 array connected diagonally and antidiagonally with exactly two mistakes, and colo. Left to Solve, problem oeis-a229681. https://github.com/Volkopat/math/tree/main/results/oeis-a229681 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A229681: Number of defective 3-colorings of an n X 4 0..2 array connected diagonally and antidiagonally with exactly two mistakes, and colo. Left to Solve, problem oeis-a229681. https://github.com/Volkopat/math/tree/main/results/oeis-a229681 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a229681,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A229681: Number of defective 3-colorings of a
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a229681},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a229681},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a229681, pull request 38606.}
 }
 ```

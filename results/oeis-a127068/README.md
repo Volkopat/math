@@ -45,7 +45,7 @@ Evidence cited by the reviewer: https://oeis.org/A127068, https://oeis.org/A1059
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A127068: Let d(m, 0) = 1, d(m, 1) = m, and d(m, k) = (m - k + 1)*d(m+1, k-1) - (k-1)*(m+1) d(m+2, k-2). Sequence gives d(3,n).. Left to Solve, problem oeis-a127068. https://github.com/Volkopat/math/tree/main/results/oeis-a127068 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A127068: Let d(m, 0) = 1, d(m, 1) = m, and d(m, k) = (m - k + 1)*d(m+1, k-1) - (k-1)*(m+1) d(m+2, k-2). Sequence gives d(3,n).. Left to Solve, problem oeis-a127068. https://github.com/Volkopat/math/tree/main/results/oeis-a127068 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a127068,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: A127068: Let d(m, 0) = 1, d(m, 1) = m, and d(
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a127068},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a127068},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a127068, pull request 24502.}
 }
 ```

@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A316586
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A316586: Array read by antidiagonals: T(n,k) is the number of elements x in SL(2,Z_n) with x^k == I mod n where I is the identity matrix.. Left to Solve, problem oeis-a316586. https://github.com/Volkopat/math/tree/main/results/oeis-a316586 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A316586: Array read by antidiagonals: T(n,k) is the number of elements x in SL(2,Z_n) with x^k == I mod n where I is the identity matrix.. Left to Solve, problem oeis-a316586. https://github.com/Volkopat/math/tree/main/results/oeis-a316586 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a316586,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A316586: Array read by antidiagonals: T(n,k) 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a316586},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a316586},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a316586, pull request 34080.}
 }
 ```

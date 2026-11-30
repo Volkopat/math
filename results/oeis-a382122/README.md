@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://oeis.org/A382122, https://oeis.org/A0001
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A382122: G.f. satisfies Sum_{n>=0} x^n * abs(1/A(x)^n) = C(x), where C(x) = 1 + x*C(x)^2 and abs(F(x)) equals the series expansion formed b. Left to Solve, problem oeis-a382122. https://github.com/Volkopat/math/tree/main/results/oeis-a382122 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A382122: G.f. satisfies Sum_{n>=0} x^n * abs(1/A(x)^n) = C(x), where C(x) = 1 + x*C(x)^2 and abs(F(x)) equals the series expansion formed b. Left to Solve, problem oeis-a382122. https://github.com/Volkopat/math/tree/main/results/oeis-a382122 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a382122,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 proof for: A382122: G.f. satisfies Sum_{n>=0} x^n * abs(
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a382122},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a382122},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a382122, pull request 35041.}
 }
 ```

@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A347205, https://oeis.org/A3472
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A347205: a(2n+1) = a(n) for n >= 0, a(2n) = a(n) + a(n - 2^A007814(n)) for n > 0 with a(0) = 1.. Left to Solve, problem oeis-a347205. https://github.com/Volkopat/math/tree/main/results/oeis-a347205 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A347205: a(2n+1) = a(n) for n >= 0, a(2n) = a(n) + a(n - 2^A007814(n)) for n > 0 with a(0) = 1.. Left to Solve, problem oeis-a347205. https://github.com/Volkopat/math/tree/main/results/oeis-a347205 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a347205,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A347205: a(2n+1) = a(n) for n >= 0, a(2n) = a
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a347205},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a347205},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a347205, pull request 34860.}
 }
 ```

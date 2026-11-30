@@ -35,7 +35,7 @@ Evidence cited by the reviewer: https://oeis.org/A384928, https://oeis.org/A3841
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A384928: Number of 2-dense sublists of divisors of the n-th triangular number.. Left to Solve, problem oeis-a384928. https://github.com/Volkopat/math/tree/main/results/oeis-a384928 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A384928: Number of 2-dense sublists of divisors of the n-th triangular number.. Left to Solve, problem oeis-a384928. https://github.com/Volkopat/math/tree/main/results/oeis-a384928 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a384928,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: A384928: Number of 2-dense sublists of diviso
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a384928},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a384928},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a384928, pull request 31889.}
 }
 ```

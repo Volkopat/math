@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A300386, https://oeis.org/A3003
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A300386: The number of paths of length 7*n from the origin to the line y = 2*x/5 with unit East and North steps that stay below the line or. Left to Solve, problem oeis-a300386. https://github.com/Volkopat/math/tree/main/results/oeis-a300386 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A300386: The number of paths of length 7*n from the origin to the line y = 2*x/5 with unit East and North steps that stay below the line or. Left to Solve, problem oeis-a300386. https://github.com/Volkopat/math/tree/main/results/oeis-a300386 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a300386,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A300386: The number of paths of length 7*n fr
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a300386},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a300386},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a300386, pull request 32564.}
 }
 ```

@@ -45,7 +45,7 @@ Evidence cited by the reviewer: https://oeis.org/A189809, https://oeis.org/A1898
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A189809: Number of right triangles on an (n+1) X 5 grid.. Left to Solve, problem oeis-a189809. https://github.com/Volkopat/math/tree/main/results/oeis-a189809 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A189809: Number of right triangles on an (n+1) X 5 grid.. Left to Solve, problem oeis-a189809. https://github.com/Volkopat/math/tree/main/results/oeis-a189809 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a189809,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: A189809: Number of right triangles on an (n+1
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a189809},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a189809},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a189809, pull request 27616.}
 }
 ```

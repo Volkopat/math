@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A131978, https://oeis.org/A1316
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A131978: A049614(n)/A131685(n).. Left to Solve, problem oeis-a131978. https://github.com/Volkopat/math/tree/main/results/oeis-a131978 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A131978: A049614(n)/A131685(n).. Left to Solve, problem oeis-a131978. https://github.com/Volkopat/math/tree/main/results/oeis-a131978 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a131978,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A131978: A049614(n)/A131685(n).. Left to Solv
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a131978},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a131978},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a131978, pull request 37725.}
 }
 ```

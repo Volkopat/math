@@ -30,7 +30,7 @@ theorem main : ∀ n p m r : ℕ, p.Prime → 5 ≤ p → 1 ≤ m → 1 ≤ r �
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A364303: Square array read by ascending antidiagonals: T(n,k) = [x^k] (1 - x)^(2*k) * Legendre_P(n*k, (1 + x)/(1 - x)) for n, k >= 0.. Left to Solve, problem oeis-a364303. https://github.com/Volkopat/math/tree/main/results/oeis-a364303 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A364303: Square array read by ascending antidiagonals: T(n,k) = [x^k] (1 - x)^(2*k) * Legendre_P(n*k, (1 + x)/(1 - x)) for n, k >= 0.. Left to Solve, problem oeis-a364303. https://github.com/Volkopat/math/tree/main/results/oeis-a364303 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a364303,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A364303: Square array read by ascending antid
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a364303},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a364303},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a364303, pull request 65766.}
 }
 ```

@@ -46,7 +46,7 @@ Evidence cited by the reviewer: https://arxiv.org/abs/2608.22635
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: Counterexamples to Dujella's conjecture on integral points on the elliptic curve attached to a Diophantine triple. Left to Solve, problem arxiv-2608.22635. https://github.com/Volkopat/math/tree/main/results/arxiv-2608.22635 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: Counterexamples to Dujella's conjecture on integral points on the elliptic curve attached to a Diophantine triple. Left to Solve, problem arxiv-2608.22635. https://github.com/Volkopat/math/tree/main/results/arxiv-2608.22635 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2608_22635,
@@ -55,6 +55,7 @@ D. Patil (2026). Lean 4 disproof for: Counterexamples to Dujella's conjecture on
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2608.22635},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2608.22635},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2608.22635, pull request 31530.}
 }
 ```

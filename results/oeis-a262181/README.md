@@ -30,7 +30,7 @@ theorem main : ∀ p : ℕ, p.Prime → 3 ≤ p →
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A262181: a(n) = total number of convex equilateral n-gons with corner angles of m*Pi/n (0 < m <= n).. Left to Solve, problem oeis-a262181. https://github.com/Volkopat/math/tree/main/results/oeis-a262181 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A262181: a(n) = total number of convex equilateral n-gons with corner angles of m*Pi/n (0 < m <= n).. Left to Solve, problem oeis-a262181. https://github.com/Volkopat/math/tree/main/results/oeis-a262181 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a262181,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A262181: a(n) = total number of convex equila
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a262181},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a262181},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a262181, pull request 83205.}
 }
 ```

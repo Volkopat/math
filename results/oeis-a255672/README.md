@@ -30,7 +30,7 @@ theorem main : ∀ p : ℕ, p.Prime → 3 ≤ p → ∀ n k : ℕ, 1 ≤ n → 1
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A255672: Coefficient of x^n in Product_{k>=1} 1/(1-x^k)^(k*n).. Left to Solve, problem oeis-a255672. https://github.com/Volkopat/math/tree/main/results/oeis-a255672 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A255672: Coefficient of x^n in Product_{k>=1} 1/(1-x^k)^(k*n).. Left to Solve, problem oeis-a255672. https://github.com/Volkopat/math/tree/main/results/oeis-a255672 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a255672,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A255672: Coefficient of x^n in Product_{k>=1}
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a255672},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a255672},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a255672, pull request 27433.}
 }
 ```

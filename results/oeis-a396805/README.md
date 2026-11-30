@@ -29,7 +29,7 @@ theorem main : ∀ n : ℕ, 1 ≤ n → a n ≡ (n : ℤ) [ZMOD 5]
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A396805: E.g.f. satisfies A(x) = x*exp( A^5(x) ).. Left to Solve, problem oeis-a396805. https://github.com/Volkopat/math/tree/main/results/oeis-a396805 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A396805: E.g.f. satisfies A(x) = x*exp( A^5(x) ).. Left to Solve, problem oeis-a396805. https://github.com/Volkopat/math/tree/main/results/oeis-a396805 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a396805,
@@ -38,6 +38,7 @@ D. Patil (2026). Lean 4 disproof for: A396805: E.g.f. satisfies A(x) = x*exp( A^
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a396805},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a396805},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a396805, pull request 23582.}
 }
 ```

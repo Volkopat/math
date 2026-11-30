@@ -50,7 +50,7 @@ Evidence cited by the reviewer: https://palomar-registry.org/entry.html?id=PALOM
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A371710: Expansion of e.g.f. A(x) satisfying Sum_{n>=0} (A(x)^n - x)^n / n! = 1.. Left to Solve, problem oeis-a371710. https://github.com/Volkopat/math/tree/main/results/oeis-a371710 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A371710: Expansion of e.g.f. A(x) satisfying Sum_{n>=0} (A(x)^n - x)^n / n! = 1.. Left to Solve, problem oeis-a371710. https://github.com/Volkopat/math/tree/main/results/oeis-a371710 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a371710,
@@ -59,6 +59,7 @@ D. Patil (2026). Lean 4 proof for: A371710: Expansion of e.g.f. A(x) satisfying 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a371710},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a371710},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a371710, pull request 30633.}
 }
 ```

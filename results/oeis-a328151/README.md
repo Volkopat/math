@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A328151, https://doi.org/10.528
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A328151: a(n) is the smallest nonnegative integer k where exactly n ordered pairs of positive integers (x, y) exist such that x^2 + y^2 = k. Left to Solve, problem oeis-a328151. https://github.com/Volkopat/math/tree/main/results/oeis-a328151 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A328151: a(n) is the smallest nonnegative integer k where exactly n ordered pairs of positive integers (x, y) exist such that x^2 + y^2 = k. Left to Solve, problem oeis-a328151. https://github.com/Volkopat/math/tree/main/results/oeis-a328151 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a328151,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A328151: a(n) is the smallest nonnegative int
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a328151},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a328151},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a328151, pull request 26758.}
 }
 ```

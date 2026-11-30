@@ -40,7 +40,7 @@ Evidence cited by the reviewer: https://oeis.org/A202050, https://oeis.org/A2020
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A202050: Number of (n+2) X 8 binary arrays avoiding patterns 001 and 110 in rows and columns.. Left to Solve, problem oeis-a202050. https://github.com/Volkopat/math/tree/main/results/oeis-a202050 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A202050: Number of (n+2) X 8 binary arrays avoiding patterns 001 and 110 in rows and columns.. Left to Solve, problem oeis-a202050. https://github.com/Volkopat/math/tree/main/results/oeis-a202050 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a202050,
@@ -49,6 +49,7 @@ D. Patil (2026). Lean 4 proof for: A202050: Number of (n+2) X 8 binary arrays av
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a202050},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a202050},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a202050, pull request 33315.}
 }
 ```

@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A380680, https://data.palomar-r
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A380680: G.f. A(x) = Sum_{n=-oo..+oo} x^(n^2) * (2 - x^n)^n/(1 - 2*x^n)^n.. Left to Solve, problem oeis-a380680. https://github.com/Volkopat/math/tree/main/results/oeis-a380680 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A380680: G.f. A(x) = Sum_{n=-oo..+oo} x^(n^2) * (2 - x^n)^n/(1 - 2*x^n)^n.. Left to Solve, problem oeis-a380680. https://github.com/Volkopat/math/tree/main/results/oeis-a380680 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a380680,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 disproof for: A380680: G.f. A(x) = Sum_{n=-oo..+oo} x^(n
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a380680},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a380680},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a380680, pull request 33253.}
 }
 ```

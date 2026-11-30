@@ -44,7 +44,7 @@ Evidence cited by the reviewer: https://oeis.org/A078536, https://oeis.org/A0781
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A078536: Infinite lower triangular matrix, M, that satisfies [M^4](i,j) = M(i+1,j+1) for all i,j>=0 where [M^n](i,j) denotes the element at. Left to Solve, problem oeis-a078536. https://github.com/Volkopat/math/tree/main/results/oeis-a078536 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A078536: Infinite lower triangular matrix, M, that satisfies [M^4](i,j) = M(i+1,j+1) for all i,j>=0 where [M^n](i,j) denotes the element at. Left to Solve, problem oeis-a078536. https://github.com/Volkopat/math/tree/main/results/oeis-a078536 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a078536,
@@ -53,6 +53,7 @@ D. Patil (2026). Lean 4 proof for: A078536: Infinite lower triangular matrix, M,
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a078536},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a078536},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a078536, pull request 32629.}
 }
 ```

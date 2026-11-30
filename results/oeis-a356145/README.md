@@ -33,7 +33,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A356145: Coefficients of the inverse refined Eulerian partition polynomials [E]^{-1}, partitional inverse to A145271. Irregular triangle re. Left to Solve, problem oeis-a356145. https://github.com/Volkopat/math/tree/main/results/oeis-a356145 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A356145: Coefficients of the inverse refined Eulerian partition polynomials [E]^{-1}, partitional inverse to A145271. Irregular triangle re. Left to Solve, problem oeis-a356145. https://github.com/Volkopat/math/tree/main/results/oeis-a356145 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a356145,
@@ -42,6 +42,7 @@ D. Patil (2026). Lean 4 proof for: A356145: Coefficients of the inverse refined 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a356145},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a356145},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a356145, pull request 35687.}
 }
 ```

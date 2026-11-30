@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A215066, https://arxiv.org/abs/
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A215066: Expansion of e.g.f.: Sum{n>=0} Product{k=1..n} (exp((2*k-1)*x) - 1).. Left to Solve, problem oeis-a215066. https://github.com/Volkopat/math/tree/main/results/oeis-a215066 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A215066: Expansion of e.g.f.: Sum{n>=0} Product{k=1..n} (exp((2*k-1)*x) - 1).. Left to Solve, problem oeis-a215066. https://github.com/Volkopat/math/tree/main/results/oeis-a215066 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a215066,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A215066: Expansion of e.g.f.: Sum{n>=0} Produ
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a215066},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a215066},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a215066, pull request 34963.}
 }
 ```

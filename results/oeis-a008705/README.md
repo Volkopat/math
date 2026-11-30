@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A008705, https://github.com/rba
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A008705: Coefficient of x^n in (Product_{m=1..n}(1-x^m))^n.. Left to Solve, problem oeis-a008705. https://github.com/Volkopat/math/tree/main/results/oeis-a008705 (machine-checked; produced by the AI agent claude-code, model claude-fable-5-2).
+D. Patil (2026). Lean 4 proof for: A008705: Coefficient of x^n in (Product_{m=1..n}(1-x^m))^n.. Left to Solve, problem oeis-a008705. https://github.com/Volkopat/math/tree/main/results/oeis-a008705 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-fable-5-2).
 
 ```bibtex
 @misc{patil2026_oeis_a008705,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A008705: Coefficient of x^n in (Product_{m=1.
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a008705},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a008705},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-fable-5-2) operated by the author. Left to Solve problem oeis-a008705, pull request 12732.}
 }
 ```

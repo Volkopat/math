@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A183632, https://oeis.org/A1836
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A183630: Number of (n+1) X 8 0..2 arrays with every 2 X 2 subblock summing to 4.. Left to Solve, problem oeis-a183630. https://github.com/Volkopat/math/tree/main/results/oeis-a183630 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A183630: Number of (n+1) X 8 0..2 arrays with every 2 X 2 subblock summing to 4.. Left to Solve, problem oeis-a183630. https://github.com/Volkopat/math/tree/main/results/oeis-a183630 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a183630,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A183630: Number of (n+1) X 8 0..2 arrays with
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a183630},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a183630},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a183630, pull request 27576.}
 }
 ```

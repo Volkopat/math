@@ -19,7 +19,7 @@
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Step H1 of Erdos338.erdos_338.variants.squares.R1.H2. Left to Solve, problem Erdos338.erdos_338.variants.squares.R1.H2.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos338.erdos_338.variants.squares.R1.H2.R1.H1 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Step H1 of Erdos338.erdos_338.variants.squares.R1.H2. Left to Solve, problem Erdos338.erdos_338.variants.squares.R1.H2.R1.H1. https://github.com/Volkopat/math/tree/main/results/Erdos338.erdos_338.variants.squares.R1.H2.R1.H1 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_erdos338_erdos_338_variants_squares_r1_h2_r1_h1,
@@ -28,6 +28,7 @@ D. Patil (2026). Lean 4 proof for: Step H1 of Erdos338.erdos_338.variants.square
   year         = {2026},
   howpublished = {Left to Solve, problem Erdos338.erdos\_338.variants.squares.R1.H2.R1.H1},
   url          = {https://github.com/Volkopat/math/tree/main/results/Erdos338.erdos_338.variants.squares.R1.H2.R1.H1},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem Erdos338.erdos\_338.variants.squares.R1.H2.R1.H1, pull request 12592.}
 }
 ```

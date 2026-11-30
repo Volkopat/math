@@ -46,7 +46,7 @@ Evidence cited by the reviewer: https://github.com/umaia1234/agentic-conjectures
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A397245: O.g.f. satisfies A(x) = exp( x + Sum_{n>=2} (4*n^2-1) * a(n)*x^n / (4*n^2) ).. Left to Solve, problem oeis-a397245. https://github.com/Volkopat/math/tree/main/results/oeis-a397245 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A397245: O.g.f. satisfies A(x) = exp( x + Sum_{n>=2} (4*n^2-1) * a(n)*x^n / (4*n^2) ).. Left to Solve, problem oeis-a397245. https://github.com/Volkopat/math/tree/main/results/oeis-a397245 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a397245,
@@ -55,6 +55,7 @@ D. Patil (2026). Lean 4 proof for: A397245: O.g.f. satisfies A(x) = exp( x + Sum
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a397245},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a397245},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a397245, pull request 33222.}
 }
 ```

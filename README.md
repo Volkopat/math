@@ -1,5 +1,7 @@
 # math
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24698700.svg)](https://doi.org/10.5281/zenodo.24698700)
+
 Machine-checked mathematics credited to D. Patil (GitHub [@Volkopat](https://github.com/Volkopat)) on
 [Left to Solve](https://lefttosolve.com), a public site where formal statements of open and known problems are proved
 in Lean 4 and checked by the Lean kernel.
@@ -62,13 +64,19 @@ To cite one result, use the `citation.bib` in its folder. For example
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a392338},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a392338},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a392338, pull request 29568.}
 }
 ```
 
 To cite the collection, use [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button) and name the
-problem id. Releases of this repository are archived on Zenodo; the DOI of the collection will be added here with the
-first release.
+problem id. Releases of this repository are archived on Zenodo:
+
+- all versions (cite this one): [10.5281/zenodo.24698700](https://doi.org/10.5281/zenodo.24698700)
+- version v2026.11.30: [10.5281/zenodo.24698701](https://doi.org/10.5281/zenodo.24698701)
+
+The DOI covers the whole collection; a single result is cited as that DOI together with its problem id, which is what
+each `citation.bib` does.
 
 ## The PDF notes
 

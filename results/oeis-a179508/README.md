@@ -35,7 +35,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A179508: a(n) is the unique integer such that Sum_{k=0..p-1} b(k)/(-n)^k == a(n) (mod p) for any prime p not dividing n, where b(0), b(1),. Left to Solve, problem oeis-a179508. https://github.com/Volkopat/math/tree/main/results/oeis-a179508 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A179508: a(n) is the unique integer such that Sum_{k=0..p-1} b(k)/(-n)^k == a(n) (mod p) for any prime p not dividing n, where b(0), b(1),. Left to Solve, problem oeis-a179508. https://github.com/Volkopat/math/tree/main/results/oeis-a179508 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a179508,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: A179508: a(n) is the unique integer such that
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a179508},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a179508},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a179508, pull request 33374.}
 }
 ```

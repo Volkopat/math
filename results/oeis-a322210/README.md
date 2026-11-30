@@ -31,7 +31,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A322210: G.f.: P(x,y) = Product{n>=1} 1/(1 - (x^n + y^n)), where P(x,y) = Sum{n>=0} Sum_{k>=0} T(n,k) * x^n*y^k, as a square table of coeff. Left to Solve, problem oeis-a322210. https://github.com/Volkopat/math/tree/main/results/oeis-a322210 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A322210: G.f.: P(x,y) = Product{n>=1} 1/(1 - (x^n + y^n)), where P(x,y) = Sum{n>=0} Sum_{k>=0} T(n,k) * x^n*y^k, as a square table of coeff. Left to Solve, problem oeis-a322210. https://github.com/Volkopat/math/tree/main/results/oeis-a322210 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a322210,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: A322210: G.f.: P(x,y) = Product{n>=1} 1/(1 - 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a322210},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a322210},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a322210, pull request 45921.}
 }
 ```

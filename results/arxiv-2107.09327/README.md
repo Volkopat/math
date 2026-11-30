@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://arxiv.org/abs/2107.09327
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: On intersection density of transitive groups of degree a product of two odd primes. Left to Solve, problem arxiv-2107.09327. https://github.com/Volkopat/math/tree/main/results/arxiv-2107.09327 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: On intersection density of transitive groups of degree a product of two odd primes. Left to Solve, problem arxiv-2107.09327. https://github.com/Volkopat/math/tree/main/results/arxiv-2107.09327 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2107_09327,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 disproof for: On intersection density of transitive grou
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2107.09327},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2107.09327},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2107.09327, pull request 29605.}
 }
 ```

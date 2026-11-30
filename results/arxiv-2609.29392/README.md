@@ -46,7 +46,7 @@ Evidence cited by the reviewer: https://arxiv.org/abs/2609.29392
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: Arrow-Wilf equivalences and enumerative results for short arrow patterns. Left to Solve, problem arxiv-2609.29392. https://github.com/Volkopat/math/tree/main/results/arxiv-2609.29392 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: Arrow-Wilf equivalences and enumerative results for short arrow patterns. Left to Solve, problem arxiv-2609.29392. https://github.com/Volkopat/math/tree/main/results/arxiv-2609.29392 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2609_29392,
@@ -55,6 +55,7 @@ D. Patil (2026). Lean 4 proof for: Arrow-Wilf equivalences and enumerative resul
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2609.29392},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2609.29392},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2609.29392, pull request 30481.}
 }
 ```

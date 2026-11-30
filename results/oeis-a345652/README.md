@@ -36,7 +36,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A345652: Expansion of the e.g.f. exp(-1 + (1 + x)*exp(-x)).. Left to Solve, problem oeis-a345652. https://github.com/Volkopat/math/tree/main/results/oeis-a345652 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A345652: Expansion of the e.g.f. exp(-1 + (1 + x)*exp(-x)).. Left to Solve, problem oeis-a345652. https://github.com/Volkopat/math/tree/main/results/oeis-a345652 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a345652,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A345652: Expansion of the e.g.f. exp(-1 + (1 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a345652},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a345652},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a345652, pull request 70661.}
 }
 ```

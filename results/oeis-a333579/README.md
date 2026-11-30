@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A333579, https://doi.org/10.528
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A333579: a(n) = [x^n] ( (1 + x + x^2)/(1 - x + x^2) )^n.. Left to Solve, problem oeis-a333579. https://github.com/Volkopat/math/tree/main/results/oeis-a333579 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A333579: a(n) = [x^n] ( (1 + x + x^2)/(1 - x + x^2) )^n.. Left to Solve, problem oeis-a333579. https://github.com/Volkopat/math/tree/main/results/oeis-a333579 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a333579,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A333579: a(n) = [x^n] ( (1 + x + x^2)/(1 - x 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a333579},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a333579},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a333579, pull request 14982.}
 }
 ```

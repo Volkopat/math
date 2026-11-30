@@ -31,7 +31,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A163921: G.f.: A(x) = exp( Sum_{n>=1} A( sigma(n)*x )^n*x^n/n ).. Left to Solve, problem oeis-a163921. https://github.com/Volkopat/math/tree/main/results/oeis-a163921 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A163921: G.f.: A(x) = exp( Sum_{n>=1} A( sigma(n)*x )^n*x^n/n ).. Left to Solve, problem oeis-a163921. https://github.com/Volkopat/math/tree/main/results/oeis-a163921 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a163921,
@@ -40,6 +40,7 @@ D. Patil (2026). Lean 4 proof for: A163921: G.f.: A(x) = exp( Sum_{n>=1} A( sigm
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a163921},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a163921},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a163921, pull request 41099.}
 }
 ```

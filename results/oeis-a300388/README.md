@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A300388, https://oeis.org/A3003
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A300388: The number of paths of length 11*n from the origin to the line y = 2*x/9 with unit East and North steps that stay below the line o. Left to Solve, problem oeis-a300388. https://github.com/Volkopat/math/tree/main/results/oeis-a300388 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A300388: The number of paths of length 11*n from the origin to the line y = 2*x/9 with unit East and North steps that stay below the line o. Left to Solve, problem oeis-a300388. https://github.com/Volkopat/math/tree/main/results/oeis-a300388 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a300388,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A300388: The number of paths of length 11*n f
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a300388},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a300388},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a300388, pull request 30120.}
 }
 ```

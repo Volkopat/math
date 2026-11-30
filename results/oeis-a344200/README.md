@@ -45,7 +45,7 @@ Evidence cited by the reviewer: https://oeis.org/A344200, https://github.com/lef
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A344200: Numbers m > 15 such that x^m + x^15 + 1 is irreducible over GF(2) while x^m + x^15 + x^12 + x^3 + 1 = x^m + (x^3 + 1)^5 is not.. Left to Solve, problem oeis-a344200. https://github.com/Volkopat/math/tree/main/results/oeis-a344200 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A344200: Numbers m > 15 such that x^m + x^15 + 1 is irreducible over GF(2) while x^m + x^15 + x^12 + x^3 + 1 = x^m + (x^3 + 1)^5 is not.. Left to Solve, problem oeis-a344200. https://github.com/Volkopat/math/tree/main/results/oeis-a344200 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a344200,
@@ -54,6 +54,7 @@ D. Patil (2026). Lean 4 proof for: A344200: Numbers m > 15 such that x^m + x^15 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a344200},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a344200},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a344200, pull request 24366.}
 }
 ```

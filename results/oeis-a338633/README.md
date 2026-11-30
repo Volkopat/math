@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A338633, https://oeis.org/A1581
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A338633: G.f. A(x) satisfies: 1 = A(x) - x/(A(x) - 2^3*x/(A(x) - 3^3*x/(A(x) - 4^3*x/(A(x) - 5^3*x/(A(x) - 6^3*x/(A(x) - ...)))))), a conti. Left to Solve, problem oeis-a338633. https://github.com/Volkopat/math/tree/main/results/oeis-a338633 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A338633: G.f. A(x) satisfies: 1 = A(x) - x/(A(x) - 2^3*x/(A(x) - 3^3*x/(A(x) - 4^3*x/(A(x) - 5^3*x/(A(x) - 6^3*x/(A(x) - ...)))))), a conti. Left to Solve, problem oeis-a338633. https://github.com/Volkopat/math/tree/main/results/oeis-a338633 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a338633,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 proof for: A338633: G.f. A(x) satisfies: 1 = A(x) - x/(A
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a338633},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a338633},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a338633, pull request 29851.}
 }
 ```

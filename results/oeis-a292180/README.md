@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A292180, https://oeis.org/A2921
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A292180: G.f.: Sum_{n=-oo..+oo} (1 + x^n)^n / (1 - x^n)^n, ignoring the constant term.. Left to Solve, problem oeis-a292180. https://github.com/Volkopat/math/tree/main/results/oeis-a292180 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A292180: G.f.: Sum_{n=-oo..+oo} (1 + x^n)^n / (1 - x^n)^n, ignoring the constant term.. Left to Solve, problem oeis-a292180. https://github.com/Volkopat/math/tree/main/results/oeis-a292180 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a292180,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A292180: G.f.: Sum_{n=-oo..+oo} (1 + x^n)^n /
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a292180},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a292180},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a292180, pull request 24563.}
 }
 ```

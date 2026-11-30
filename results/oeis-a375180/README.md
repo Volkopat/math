@@ -35,7 +35,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A375180: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)*binomial(3*n, k)^3.. Left to Solve, problem oeis-a375180. https://github.com/Volkopat/math/tree/main/results/oeis-a375180 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A375180: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)*binomial(3*n, k)^3.. Left to Solve, problem oeis-a375180. https://github.com/Volkopat/math/tree/main/results/oeis-a375180 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a375180,
@@ -44,6 +44,7 @@ D. Patil (2026). Lean 4 proof for: A375180: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a375180},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a375180},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a375180, pull request 15018.}
 }
 ```

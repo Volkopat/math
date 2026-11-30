@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://oeis.org/A217924, https://oeis.org/A3722
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A217924: a(n) = n! * [x^n] exp(2*exp(x) - x - 2). Row sums of triangle A217537.. Left to Solve, problem oeis-a217924. https://github.com/Volkopat/math/tree/main/results/oeis-a217924 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A217924: a(n) = n! * [x^n] exp(2*exp(x) - x - 2). Row sums of triangle A217537.. Left to Solve, problem oeis-a217924. https://github.com/Volkopat/math/tree/main/results/oeis-a217924 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a217924,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 proof for: A217924: a(n) = n! * [x^n] exp(2*exp(x) - x -
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a217924},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a217924},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a217924, pull request 33604.}
 }
 ```

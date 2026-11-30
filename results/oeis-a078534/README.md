@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A078534
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A078534: Coefficients of power series that satisfies A(x)^5 - 25*x*A(x)^6 = 1, A(0)=1.. Left to Solve, problem oeis-a078534. https://github.com/Volkopat/math/tree/main/results/oeis-a078534 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A078534: Coefficients of power series that satisfies A(x)^5 - 25*x*A(x)^6 = 1, A(0)=1.. Left to Solve, problem oeis-a078534. https://github.com/Volkopat/math/tree/main/results/oeis-a078534 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a078534,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 proof for: A078534: Coefficients of power series that sa
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a078534},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a078534},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a078534, pull request 32888.}
 }
 ```

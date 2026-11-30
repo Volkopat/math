@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A087659: a(n) = hypergeom([ -n, (n+4)/2, (n+5)/2], [3, 2], -4).. Left to Solve, problem oeis-a087659. https://github.com/Volkopat/math/tree/main/results/oeis-a087659 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A087659: a(n) = hypergeom([ -n, (n+4)/2, (n+5)/2], [3, 2], -4).. Left to Solve, problem oeis-a087659. https://github.com/Volkopat/math/tree/main/results/oeis-a087659 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a087659,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A087659: a(n) = hypergeom([ -n, (n+4)/2, (n+5
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a087659},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a087659},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a087659, pull request 34108.}
 }
 ```

@@ -42,7 +42,7 @@ Evidence cited by the reviewer: https://github.com/the-omega-institute/trureturi
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A361552: Expansion of g.f. A(x) satisfying 2*x = Sum_{n=-oo..+oo} x^(n*(3*n+1)/2) * (A(x)^(3*n) - 1/A(x)^(3*n+1)).. Left to Solve, problem oeis-a361552. https://github.com/Volkopat/math/tree/main/results/oeis-a361552 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A361552: Expansion of g.f. A(x) satisfying 2*x = Sum_{n=-oo..+oo} x^(n*(3*n+1)/2) * (A(x)^(3*n) - 1/A(x)^(3*n+1)).. Left to Solve, problem oeis-a361552. https://github.com/Volkopat/math/tree/main/results/oeis-a361552 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a361552,
@@ -51,6 +51,7 @@ D. Patil (2026). Lean 4 proof for: A361552: Expansion of g.f. A(x) satisfying 2*
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a361552},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a361552},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a361552, pull request 24587.}
 }
 ```

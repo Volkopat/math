@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A180632: Minimum length of a string over the alphabet A = {1,2,...,n} that contains every permutation of A as a substring exactly once, als. Left to Solve, problem oeis-a180632. https://github.com/Volkopat/math/tree/main/results/oeis-a180632 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A180632: Minimum length of a string over the alphabet A = {1,2,...,n} that contains every permutation of A as a substring exactly once, als. Left to Solve, problem oeis-a180632. https://github.com/Volkopat/math/tree/main/results/oeis-a180632 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a180632,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 disproof for: A180632: Minimum length of a string over t
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a180632},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a180632},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a180632, pull request 65351.}
 }
 ```

@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A227121, https://oeis.org/A2271
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A227121: Number of n X 2 0,1 arrays indicating 2 X 2 subblocks of some larger (n+1) X 3 binary array having a sum of zero, with rows and co. Left to Solve, problem oeis-a227121. https://github.com/Volkopat/math/tree/main/results/oeis-a227121 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A227121: Number of n X 2 0,1 arrays indicating 2 X 2 subblocks of some larger (n+1) X 3 binary array having a sum of zero, with rows and co. Left to Solve, problem oeis-a227121. https://github.com/Volkopat/math/tree/main/results/oeis-a227121 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a227121,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A227121: Number of n X 2 0,1 arrays indicatin
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a227121},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a227121},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a227121, pull request 36665.}
 }
 ```

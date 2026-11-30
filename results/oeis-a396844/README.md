@@ -36,7 +36,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A396844: G.f. A(x) satisfies A( x*A(x) - 4*x*A(x)^2 ) = x^2.. Left to Solve, problem oeis-a396844. https://github.com/Volkopat/math/tree/main/results/oeis-a396844 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A396844: G.f. A(x) satisfies A( x*A(x) - 4*x*A(x)^2 ) = x^2.. Left to Solve, problem oeis-a396844. https://github.com/Volkopat/math/tree/main/results/oeis-a396844 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a396844,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 disproof for: A396844: G.f. A(x) satisfies A( x*A(x) - 4
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a396844},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a396844},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a396844, pull request 26855.}
 }
 ```

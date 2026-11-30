@@ -30,7 +30,7 @@ theorem main : ∀ p n k : ℕ, p.Prime → 5 ≤ p → 1 ≤ n → 1 ≤ k →
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A091527: a(n) = ((3*n)!/n!^2)*(Gamma(1+n/2)/Gamma(1+3n/2)).. Left to Solve, problem oeis-a091527. https://github.com/Volkopat/math/tree/main/results/oeis-a091527 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A091527: a(n) = ((3*n)!/n!^2)*(Gamma(1+n/2)/Gamma(1+3n/2)).. Left to Solve, problem oeis-a091527. https://github.com/Volkopat/math/tree/main/results/oeis-a091527 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a091527,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A091527: a(n) = ((3*n)!/n!^2)*(Gamma(1+n/2)/G
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a091527},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a091527},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a091527, pull request 66378.}
 }
 ```

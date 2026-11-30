@@ -43,7 +43,7 @@ Evidence cited by the reviewer: https://oeis.org/A078124, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A078124: Second column, M(n+1,1) for n>=0, of infinite lower triangular matrix M defined in A078122.. Left to Solve, problem oeis-a078124. https://github.com/Volkopat/math/tree/main/results/oeis-a078124 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A078124: Second column, M(n+1,1) for n>=0, of infinite lower triangular matrix M defined in A078122.. Left to Solve, problem oeis-a078124. https://github.com/Volkopat/math/tree/main/results/oeis-a078124 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a078124,
@@ -52,6 +52,7 @@ D. Patil (2026). Lean 4 proof for: A078124: Second column, M(n+1,1) for n>=0, of
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a078124},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a078124},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a078124, pull request 32836.}
 }
 ```

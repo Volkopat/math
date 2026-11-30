@@ -37,7 +37,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A293483: The number of 6th powers in the multiplicative group modulo n.. Left to Solve, problem oeis-a293483. https://github.com/Volkopat/math/tree/main/results/oeis-a293483 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A293483: The number of 6th powers in the multiplicative group modulo n.. Left to Solve, problem oeis-a293483. https://github.com/Volkopat/math/tree/main/results/oeis-a293483 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a293483,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A293483: The number of 6th powers in the mult
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a293483},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a293483},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a293483, pull request 34977.}
 }
 ```

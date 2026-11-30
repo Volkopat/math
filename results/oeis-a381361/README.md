@@ -30,7 +30,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A381361: E.g.f. satisfies A(x) = exp( Integral abs(1/A(x)^2) dx ), where abs(F(x)) equals the series expansion formed by the unsigned coeff. Left to Solve, problem oeis-a381361. https://github.com/Volkopat/math/tree/main/results/oeis-a381361 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A381361: E.g.f. satisfies A(x) = exp( Integral abs(1/A(x)^2) dx ), where abs(F(x)) equals the series expansion formed by the unsigned coeff. Left to Solve, problem oeis-a381361. https://github.com/Volkopat/math/tree/main/results/oeis-a381361 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a381361,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A381361: E.g.f. satisfies A(x) = exp( Integra
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a381361},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a381361},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a381361, pull request 37414.}
 }
 ```

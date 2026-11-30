@@ -30,7 +30,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A183241: G.f.: A(x) = exp( Sum_{n>=1} A183240(n)*x^n/n ) where A183240 is the sums of the squares of multinomial coefficients.. Left to Solve, problem oeis-a183241. https://github.com/Volkopat/math/tree/main/results/oeis-a183241 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A183241: G.f.: A(x) = exp( Sum_{n>=1} A183240(n)*x^n/n ) where A183240 is the sums of the squares of multinomial coefficients.. Left to Solve, problem oeis-a183241. https://github.com/Volkopat/math/tree/main/results/oeis-a183241 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a183241,
@@ -39,6 +39,7 @@ D. Patil (2026). Lean 4 proof for: A183241: G.f.: A(x) = exp( Sum_{n>=1} A183240
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a183241},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a183241},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a183241, pull request 39872.}
 }
 ```

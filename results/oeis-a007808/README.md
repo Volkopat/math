@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://oeis.org/A007808
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A007808: Number of directed column-convex polyominoes of height n: a(k+1)=(k+1)*a(k)+(a(1)+...+a(k)).. Left to Solve, problem oeis-a007808. https://github.com/Volkopat/math/tree/main/results/oeis-a007808 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A007808: Number of directed column-convex polyominoes of height n: a(k+1)=(k+1)*a(k)+(a(1)+...+a(k)).. Left to Solve, problem oeis-a007808. https://github.com/Volkopat/math/tree/main/results/oeis-a007808 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a007808,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A007808: Number of directed column-convex pol
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a007808},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a007808},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a007808, pull request 24437.}
 }
 ```

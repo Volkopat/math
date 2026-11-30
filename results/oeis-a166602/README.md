@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A067656, https://oeis.org/A1666
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A166602: Numbers k such that Sum{i=1..k} i^2 divides Product{i=1..k} i^2.. Left to Solve, problem oeis-a166602. https://github.com/Volkopat/math/tree/main/results/oeis-a166602 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A166602: Numbers k such that Sum{i=1..k} i^2 divides Product{i=1..k} i^2.. Left to Solve, problem oeis-a166602. https://github.com/Volkopat/math/tree/main/results/oeis-a166602 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a166602,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A166602: Numbers k such that Sum{i=1..k} i^2 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a166602},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a166602},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a166602, pull request 34403.}
 }
 ```

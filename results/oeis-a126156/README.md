@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://github.com/the-omega-institute/trureturi
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A126156: Expansion of e.g.f. sqrt(sec(sqrt(2)*x)), showing coefficients of only the even powers of x.. Left to Solve, problem oeis-a126156. https://github.com/Volkopat/math/tree/main/results/oeis-a126156 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A126156: Expansion of e.g.f. sqrt(sec(sqrt(2)*x)), showing coefficients of only the even powers of x.. Left to Solve, problem oeis-a126156. https://github.com/Volkopat/math/tree/main/results/oeis-a126156 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a126156,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 disproof for: A126156: Expansion of e.g.f. sqrt(sec(sqrt
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a126156},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a126156},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a126156, pull request 33197.}
 }
 ```

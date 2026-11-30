@@ -43,7 +43,7 @@ Evidence cited by the reviewer: https://oeis.org/A396846, https://github.com/the
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A396846: L.g.f. Sum{n>=1} a(n)*x^n/n = log(1+x + Sum{n>=2} 4*n/(4*n^2-1) * a(n)*x^n ).. Left to Solve, problem oeis-a396846. https://github.com/Volkopat/math/tree/main/results/oeis-a396846 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A396846: L.g.f. Sum{n>=1} a(n)*x^n/n = log(1+x + Sum{n>=2} 4*n/(4*n^2-1) * a(n)*x^n ).. Left to Solve, problem oeis-a396846. https://github.com/Volkopat/math/tree/main/results/oeis-a396846 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a396846,
@@ -52,6 +52,7 @@ D. Patil (2026). Lean 4 proof for: A396846: L.g.f. Sum{n>=1} a(n)*x^n/n = log(1+
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a396846},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a396846},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a396846, pull request 31860.}
 }
 ```

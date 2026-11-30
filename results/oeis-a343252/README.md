@@ -39,7 +39,7 @@ Evidence cited by the reviewer: https://doi.org/10.5281/zenodo.23455399, https:/
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A343252: a(n) is the least k0 <= n such that v7(n), the 7-adic order of n, can be obtained by the formula: v7(n) = log7(n / L7(k0, n)), whe. Left to Solve, problem oeis-a343252. https://github.com/Volkopat/math/tree/main/results/oeis-a343252 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A343252: a(n) is the least k0 <= n such that v7(n), the 7-adic order of n, can be obtained by the formula: v7(n) = log7(n / L7(k0, n)), whe. Left to Solve, problem oeis-a343252. https://github.com/Volkopat/math/tree/main/results/oeis-a343252 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a343252,
@@ -48,6 +48,7 @@ D. Patil (2026). Lean 4 proof for: A343252: a(n) is the least k0 <= n such that 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a343252},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a343252},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a343252, pull request 34674.}
 }
 ```

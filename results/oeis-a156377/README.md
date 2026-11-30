@@ -37,7 +37,7 @@ Evidence cited by the reviewer: https://oeis.org/A156377, https://oeis.org/A1563
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A156377: Numerator of Euler(n, 1/16).. Left to Solve, problem oeis-a156377. https://github.com/Volkopat/math/tree/main/results/oeis-a156377 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A156377: Numerator of Euler(n, 1/16).. Left to Solve, problem oeis-a156377. https://github.com/Volkopat/math/tree/main/results/oeis-a156377 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a156377,
@@ -46,6 +46,7 @@ D. Patil (2026). Lean 4 proof for: A156377: Numerator of Euler(n, 1/16).. Left t
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a156377},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a156377},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a156377, pull request 24293.}
 }
 ```

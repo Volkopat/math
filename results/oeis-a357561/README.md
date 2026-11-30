@@ -38,7 +38,7 @@ Evidence cited by the reviewer: https://oeis.org/A357561, https://oeis.org/A3575
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A357561: a(n) = the numerator of ( Sum_{k = 1..n} (-1)^(n+k)*(1/k^3)*binomial(n,k)* binomial(n+k,k)^2 ).. Left to Solve, problem oeis-a357561. https://github.com/Volkopat/math/tree/main/results/oeis-a357561 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A357561: a(n) = the numerator of ( Sum_{k = 1..n} (-1)^(n+k)*(1/k^3)*binomial(n,k)* binomial(n+k,k)^2 ).. Left to Solve, problem oeis-a357561. https://github.com/Volkopat/math/tree/main/results/oeis-a357561 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a357561,
@@ -47,6 +47,7 @@ D. Patil (2026). Lean 4 proof for: A357561: a(n) = the numerator of ( Sum_{k = 1
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a357561},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a357561},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a357561, pull request 16078.}
 }
 ```

@@ -32,7 +32,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A225894: Number of n X 2 binary arrays whose sum with another n X 2 binary array containing no more than a single 1 has rows and columns in. Left to Solve, problem oeis-a225894. https://github.com/Volkopat/math/tree/main/results/oeis-a225894 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A225894: Number of n X 2 binary arrays whose sum with another n X 2 binary array containing no more than a single 1 has rows and columns in. Left to Solve, problem oeis-a225894. https://github.com/Volkopat/math/tree/main/results/oeis-a225894 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a225894,
@@ -41,6 +41,7 @@ D. Patil (2026). Lean 4 proof for: A225894: Number of n X 2 binary arrays whose 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a225894},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a225894},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a225894, pull request 36620.}
 }
 ```

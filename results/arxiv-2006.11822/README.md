@@ -59,7 +59,7 @@ theorem main :
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: On cyclic left modules and arbitrary bimodules over the octonions. Left to Solve, problem arxiv-2006.11822. https://github.com/Volkopat/math/tree/main/results/arxiv-2006.11822 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: On cyclic left modules and arbitrary bimodules over the octonions. Left to Solve, problem arxiv-2006.11822. https://github.com/Volkopat/math/tree/main/results/arxiv-2006.11822 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_arxiv_2006_11822,
@@ -68,6 +68,7 @@ D. Patil (2026). Lean 4 proof for: On cyclic left modules and arbitrary bimodule
   year         = {2026},
   howpublished = {Left to Solve, problem arxiv-2006.11822},
   url          = {https://github.com/Volkopat/math/tree/main/results/arxiv-2006.11822},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem arxiv-2006.11822, pull request 47680.}
 }
 ```

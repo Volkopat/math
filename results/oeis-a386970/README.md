@@ -36,7 +36,7 @@ Evidence cited by the reviewer: https://oeis.org/A386970, https://github.com/vex
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A386970: Period of Langton's ant on an n X 3 torus.. Left to Solve, problem oeis-a386970. https://github.com/Volkopat/math/tree/main/results/oeis-a386970 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A386970: Period of Langton's ant on an n X 3 torus.. Left to Solve, problem oeis-a386970. https://github.com/Volkopat/math/tree/main/results/oeis-a386970 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a386970,
@@ -45,6 +45,7 @@ D. Patil (2026). Lean 4 proof for: A386970: Period of Langton's ant on an n X 3 
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a386970},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a386970},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a386970, pull request 26824.}
 }
 ```

@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A338636, https://doi.org/10.528
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A338636: G.f. A(x) satisfies: 1 = A(x) - x/(A(x) - 3^2*x/(A(x) - 5^2*x/(A(x) - 7^2*x/(A(x) - 9^2*x/(A(x) - ...))))), a continued fraction r. Left to Solve, problem oeis-a338636. https://github.com/Volkopat/math/tree/main/results/oeis-a338636 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 proof for: A338636: G.f. A(x) satisfies: 1 = A(x) - x/(A(x) - 3^2*x/(A(x) - 5^2*x/(A(x) - 7^2*x/(A(x) - 9^2*x/(A(x) - ...))))), a continued fraction r. Left to Solve, problem oeis-a338636. https://github.com/Volkopat/math/tree/main/results/oeis-a338636 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a338636,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 proof for: A338636: G.f. A(x) satisfies: 1 = A(x) - x/(A
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a338636},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a338636},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a338636, pull request 33240.}
 }
 ```

@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A395546, https://oeis.org/A3964
 
 ## How to cite
 
-D. Patil (2026). Lean 4 disproof for: A395546: Number of satisfiable 3-SAT formulas with n variables and 5 clauses in the multiset clause model.. Left to Solve, problem oeis-a395546. https://github.com/Volkopat/math/tree/main/results/oeis-a395546 (machine-checked; produced by the AI agent antigravity, model gemini).
+D. Patil (2026). Lean 4 disproof for: A395546: Number of satisfiable 3-SAT formulas with n variables and 5 clauses in the multiset clause model.. Left to Solve, problem oeis-a395546. https://github.com/Volkopat/math/tree/main/results/oeis-a395546 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
 
 ```bibtex
 @misc{patil2026_oeis_a395546,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 disproof for: A395546: Number of satisfiable 3-SAT formu
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a395546},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a395546},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a395546, pull request 29857.}
 }
 ```

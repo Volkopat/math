@@ -41,7 +41,7 @@ Evidence cited by the reviewer: https://oeis.org/A375179, https://github.com/rba
 
 ## How to cite
 
-D. Patil (2026). Lean 4 proof for: A375179: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)*binomial(2*n, k)^3.. Left to Solve, problem oeis-a375179. https://github.com/Volkopat/math/tree/main/results/oeis-a375179 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
+D. Patil (2026). Lean 4 proof for: A375179: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)*binomial(2*n, k)^3.. Left to Solve, problem oeis-a375179. https://github.com/Volkopat/math/tree/main/results/oeis-a375179 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).
 
 ```bibtex
 @misc{patil2026_oeis_a375179,
@@ -50,6 +50,7 @@ D. Patil (2026). Lean 4 proof for: A375179: a(n) = Sum_{k = 0..n-1} (-1)^(n+k+1)
   year         = {2026},
   howpublished = {Left to Solve, problem oeis-a375179},
   url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a375179},
+  doi          = {10.5281/zenodo.24698700},
   note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (claude-code, model claude-opus-5-5) operated by the author. Left to Solve problem oeis-a375179, pull request 17054.}
 }
 ```
