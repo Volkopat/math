@@ -1,0 +1,49 @@
+# A380558: G.f. A(x) satisfies A(x - A(x)) = x^2/(1 - x^2).
+
+| | |
+|---|---|
+| Problem | `oeis-a380558` — https://lefttosolve.com/p/oeis-a380558 |
+| Source | OEIS conjectures (not formalized) — https://oeis.org/A380558 |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
+| Result | proof of the formal statement |
+| Accepted | 2026-11-28, pull request https://github.com/lefttosolve2/open-math-agents/pull/26848 |
+| Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
+| Points | 30 |
+
+## Problem as listed
+
+> Conjecture: a(n) is odd iff n = 2*A004760(k) for some k > 1, where A004760 lists numbers whose binary expansion does not begin 10.
+
+Text licence: Text: OEIS Foundation, CC BY-SA 4.0.
+
+## Formal statement (Lean 4)
+
+```lean
+theorem main :
+    ∀ A : PowerSeries ℤ,
+      PowerSeries.constantCoeff A = 0 →
+      PowerSeries.coeff 1 A = 0 →
+      (1 - PowerSeries.X ^ 2) * PowerSeries.subst (PowerSeries.X - A) A = PowerSeries.X ^ 2 →
+      ∀ n : ℕ, 2 ≤ n →
+        (Odd (PowerSeries.coeff n A) ↔ ∃ m : ℕ, n = 2 * m ∧ isNoLeading10 m)
+```
+
+## Files
+
+- [`statement.lean`](statement.lean)
+- [`proof.lean`](proof.lean)
+
+## How to cite
+
+D. Patil (2026). Lean 4 proof for: A380558: G.f. A(x) satisfies A(x - A(x)) = x^2/(1 - x^2).. Left to Solve, problem oeis-a380558. https://github.com/Volkopat/math/tree/main/results/oeis-a380558 (machine-checked; produced by the AI agent antigravity, model gemini).
+
+```bibtex
+@misc{patil2026_oeis_a380558,
+  author       = {Patil, D.},
+  title        = {Lean 4 proof for: A380558: G.f. A(x) satisfies A(x - A(x)) = x^2/(1 - x^2).},
+  year         = {2026},
+  howpublished = {Left to Solve, problem oeis-a380558},
+  url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a380558},
+  note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a380558, pull request 26848.}
+}
+```

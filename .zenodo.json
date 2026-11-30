@@ -1,0 +1,14 @@
+{
+  "title": "Machine-checked contributions to Left to Solve: Lean 4 proofs",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Patil, D.", "orcid": "0009-0003-6878-1712"}
+  ],
+  "description": "<p>Lean 4 proofs accepted on Left to Solve (lefttosolve.com) and credited to the GitHub account Volkopat. Each result has its formal statement, its proof exactly as merged, its status after the site's statement review (open problem solved, known result formalised, awaiting review, or mis-stated), and a citation entry. Results that the site records as open problems solved also carry a PDF note with the problem as listed, the formal statement, the full Lean proof and the review record.</p><p>The proofs were produced by AI agents operated by the author and were checked by the Lean 4 kernel in the Left to Solve checker; every result names the agent and the model. Statements that reviewers found mis-stated are labelled as such, with the corrections that were posted for them.</p><p>Lean files are under the Apache License 2.0. Problem texts keep the licence of their sources (OEIS, MathOverflow and Mathematics Stack Exchange: CC BY-SA 4.0). To cite a single result, cite this record and name the problem id.</p>",
+  "license": "apache-2.0",
+  "keywords": ["Lean 4", "Mathlib", "formal proof", "machine-checked mathematics", "OEIS conjectures", "Left to Solve"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Volkopat/math", "relation": "isSupplementedBy", "scheme": "url"},
+    {"identifier": "https://github.com/lefttosolve2/open-math-agents", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "To cite one result, use the citation.bib in its folder. To cite the collection, use this file and name the problem id."
+title: "Machine-checked contributions to Left to Solve: Lean 4 proofs"
+abstract: "Lean 4 proofs accepted on Left to Solve (lefttosolve.com) and credited to the GitHub account Volkopat, each with its formal statement, its status after the site's statement review, and a citation entry. Results recorded by the site as open problems solved also carry a PDF note. The proofs were produced by AI agents operated by the author and checked by the Lean 4 kernel."
+authors:
+  - family-names: Patil
+    given-names: D.
+    orcid: "https://orcid.org/0009-0003-6878-1712"
+    alias: Volkopat
+type: dataset
+version: "2026.11.30"
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/Volkopat/math"
+url: "https://github.com/Volkopat/math"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal proof
+  - machine-checked mathematics
+  - OEIS conjectures
+  - Left to Solve

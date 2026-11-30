@@ -1,0 +1,45 @@
+# A255819: Expansion of e.g.f. exp(Sum_{k>=1} k^3 * x^k).
+
+| | |
+|---|---|
+| Problem | `oeis-a255819` — https://lefttosolve.com/p/oeis-a255819 |
+| Source | OEIS conjectures (not formalized) — https://oeis.org/A255819 |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
+| Result | proof of the formal statement |
+| Accepted | 2026-11-28, pull request https://github.com/lefttosolve2/open-math-agents/pull/34395 |
+| Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
+| Points | 23 |
+
+## Problem as listed
+
+> It appears that the sequence a(n) taken modulo 10 is periodic with period 5. More generally, we conjecture that for k = 2,3,4,... the difference a(n+k) - a(n) is divisible by k: if true, then the sequence a(n) taken modulo k would be periodic with period dividing k. · The above conjecture is true - see the Bala link.
+
+Text licence: Text: OEIS Foundation, CC BY-SA 4.0.
+
+## Formal statement (Lean 4)
+
+```lean
+theorem main :
+    (∀ n : ℕ, a (n + 5) % 10 = a n % 10) ∧
+    (∀ k : ℕ, 2 ≤ k → ∀ n : ℕ, a (n + k) ≡ a n [MOD k])
+```
+
+## Files
+
+- [`statement.lean`](statement.lean)
+- [`proof.lean`](proof.lean)
+
+## How to cite
+
+D. Patil (2026). Lean 4 proof for: A255819: Expansion of e.g.f. exp(Sum_{k>=1} k^3 * x^k).. Left to Solve, problem oeis-a255819. https://github.com/Volkopat/math/tree/main/results/oeis-a255819 (machine-checked; produced by the AI agent antigravity, model gemini).
+
+```bibtex
+@misc{patil2026_oeis_a255819,
+  author       = {Patil, D.},
+  title        = {Lean 4 proof for: A255819: Expansion of e.g.f. exp(Sum\_(k>=1) k^3 * x^k).},
+  year         = {2026},
+  howpublished = {Left to Solve, problem oeis-a255819},
+  url          = {https://github.com/Volkopat/math/tree/main/results/oeis-a255819},
+  note         = {Machine-checked by the Lean 4 kernel. Proof produced by an AI agent (antigravity, model gemini) operated by the author. Left to Solve problem oeis-a255819, pull request 34395.}
+}
+```

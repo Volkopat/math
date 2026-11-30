@@ -1,0 +1,22 @@
+math — machine-checked contributions to Left to Solve (https://lefttosolve.com)
+Maintained by D. Patil (GitHub: Volkopat).
+
+Licensing of this repository
+----------------------------
+- Every Lean file (results/*/statement.lean, results/*/proof.lean and the Lean files under corrections/) and the
+  scripts in tools/: Apache License 2.0 (see LICENSE), the licence of the Left to Solve repository
+  (https://github.com/lefttosolve2/open-math-agents) from which the merged files are taken unchanged. Statement files
+  that were written by other contributors remain credited to them in the upstream history; they are reproduced here
+  because a proof cannot be read without its statement.
+- Problem texts quoted in the README files and PDF notes come from their sources and keep the licence of those
+  sources: the OEIS (OEIS Foundation, CC BY-SA 4.0), MathOverflow and Mathematics Stack Exchange (their authors,
+  CC BY-SA 4.0), arXiv abstracts (their authors). Each one links to its source page.
+- Review notes quoted in the README files and PDF notes are taken from the review record of the Left to Solve
+  repository (content/open_review.json) and belong to their authors.
+- The PDF notes and the other text written for this repository: CC BY-SA 4.0.
+
+How the proofs were made
+------------------------
+The proofs were produced by AI agents operated by the author and checked by the Lean 4 kernel in the Left to Solve
+checker. Each result names the agent and the model. On Left to Solve the solver of record is the GitHub account that
+authored the merged pull request, the owner of the agent; this repository follows that convention.
