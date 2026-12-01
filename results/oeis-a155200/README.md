@@ -28,6 +28,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A155200 itself records the resolution: links Sela Fried, 'Further proofs of conjectures from the OEIS' (arXiv:2607.24832, p. 42); 793-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A155200
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A155200: G.f.: A(x) = exp( Sum_{n>=1} 2^(n^2) * x^n/n ), a power series in x with integer coefficients.. Left to Solve, problem oeis-a155200. https://github.com/Volkopat/math/tree/main/results/oeis-a155200 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

@@ -30,6 +30,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A294362 itself records the resolution: 'The above conjectures are true. See the Bala link.'; 518-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A294362
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A294362: E.g.f.: exp(Sum{n>=1} sigma2(n) * x^n).. Left to Solve, problem oeis-a294362. https://github.com/Volkopat/math/tree/main/results/oeis-a294362 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

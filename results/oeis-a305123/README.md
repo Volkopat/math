@@ -33,6 +33,12 @@ theorem main : ∀ (A : PowerSeries ℤ),
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A305123 itself records the resolution: links Sela Fried, 'Proofs of Ten Conjectures From the OEIS' (J. Int. Seq. 29 (2026), pp. 9-12); 484-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A305123
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A305123: G.f.: Sum{k>=1} x^(2*k-1)/(1+x^(2*k-1)) * Product{k>=1} 1/(1-x^k).. Left to Solve, problem oeis-a305123. https://github.com/Volkopat/math/tree/main/results/oeis-a305123 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

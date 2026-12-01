@@ -29,6 +29,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A101914 itself records the resolution: 'The conjecture is wrong. The g.f. is dependent on the number of terms. - Johannes W. Meijer, Aug 08 2011'; 453-line disproof.
+
+Evidence cited by the reviewer: https://oeis.org/A101914
+
 ## How to cite
 
 D. Patil (2026). Lean 4 disproof for: A101914: G.f. satisfies: A(x) = 1/(1 + x*A(x^4)) and also the continued fraction: 1 + x*A(x^5) = [1; 1/x, 1/x^4, 1/x^16, 1/x^64, ..., 1/x^(. Left to Solve, problem oeis-a101914. https://github.com/Volkopat/math/tree/main/results/oeis-a101914 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

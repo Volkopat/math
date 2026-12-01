@@ -37,6 +37,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A019429 itself records the resolution: 'The above conjectures are correct' via Lambert's continued fraction for tan; 446-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A019429
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A019429: Continued fraction for tan(1/6).. Left to Solve, problem oeis-a019429. https://github.com/Volkopat/math/tree/main/results/oeis-a019429 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

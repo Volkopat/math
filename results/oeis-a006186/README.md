@@ -30,6 +30,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A006186 itself records the resolution: 'The g.f. ... conjectured by Simon Plouffe in his 1992 dissertation is incorrect'; 95-line disproof.
+
+Evidence cited by the reviewer: https://oeis.org/A006186
+
 ## How to cite
 
 D. Patil (2026). Lean 4 disproof for: A006186: Number of pair-coverings with largest block size 4.. Left to Solve, problem oeis-a006186. https://github.com/Volkopat/math/tree/main/results/oeis-a006186 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

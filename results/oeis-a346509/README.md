@@ -28,6 +28,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A346509 itself records the resolution: 'The conjecture is true since the sequence ... has positive asymptotic density (see Corollary 1 in Spezia link)' (Stefano Spezia, Mar 2026); 646-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A346509
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A346509: Number of positive integers with n digits that are the product of two integers greater than 1 and ending with 1.. Left to Solve, problem oeis-a346509. https://github.com/Volkopat/math/tree/main/results/oeis-a346509 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

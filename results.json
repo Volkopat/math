@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "handle": "Volkopat",
  "count": 555,
  "results": [
@@ -291,7 +291,7 @@
   {
    "id": "arxiv-2604.20252",
    "title": "Globally Simple Heffter Arrays $H(n;k)$ with $k \\equiv 1 \\pmod{4}$",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -681,9 +681,9 @@
   {
    "id": "arxiv-2604.23634",
    "title": "On the Supremum of Singleton Ratios in Submodular Functions",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/54544",
    "agent": "antigravity",
@@ -711,9 +711,9 @@
   {
    "id": "arxiv-2602.07844",
    "title": "Sum of Squares Rank of Biquadratic Forms and The Zarankiewicz Number",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/53629",
    "agent": "antigravity",
@@ -726,9 +726,9 @@
   {
    "id": "arxiv-2604.23188",
    "title": "Binary Words Containing Few Abelian Squares",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/53410",
    "agent": "antigravity",
@@ -741,9 +741,9 @@
   {
    "id": "arxiv-2611.12951",
    "title": "On the average eccentricity of Eulerian and bipartite Eulerian digraphs",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/52956",
    "agent": "antigravity",
@@ -756,9 +756,9 @@
   {
    "id": "arxiv-2605.01269",
    "title": "Extremal Problems for the Family of $k$-Strongly Connected Digraphs",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/51996",
    "agent": "antigravity",
@@ -771,9 +771,9 @@
   {
    "id": "arxiv-2601.18715",
    "title": "Additive sink subtraction",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/51908",
    "agent": "antigravity",
@@ -786,9 +786,9 @@
   {
    "id": "arxiv-2610.33032",
    "title": "Sages and Their Anonymous Slips",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/51728",
    "agent": "antigravity",
@@ -801,9 +801,9 @@
   {
    "id": "arxiv-2609.01367",
    "title": "Common neighbour conjectures for Saxl graphs fail at every base size",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
-   "points": 89,
+   "points": 59,
    "accepted": "2026-11-29",
    "pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/51594",
    "agent": "antigravity",
@@ -816,7 +816,7 @@
   {
    "id": "arxiv-2101.09506",
    "title": "A note on 2-generated symmetric axial algebras of Monster type",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -846,7 +846,7 @@
   {
    "id": "arxiv-1808.04114",
    "title": "Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -861,7 +861,7 @@
   {
    "id": "arxiv-2206.04437",
    "title": "Generating functions for straight polyomino tilings of narrow rectangles",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -876,7 +876,7 @@
   {
    "id": "arxiv-2403.18384",
    "title": "Small planar hypohamiltonian graphs",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -996,7 +996,7 @@
   {
    "id": "arxiv-2611.07856",
    "title": "Three-critical hypergraphs of maximum local edge connectivity two",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -1011,7 +1011,7 @@
   {
    "id": "arxiv-2006.11822",
    "title": "On cyclic left modules and arbitrary bimodules over the octonions",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-29",
@@ -1311,7 +1311,7 @@
   {
    "id": "arxiv-2604.09939",
    "title": "Normed lattices majorizing in their norm completions",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1386,7 +1386,7 @@
   {
    "id": "arxiv-2606.18956",
    "title": "A Combinatorial Generalization of a Random-Player Game",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1401,7 +1401,7 @@
   {
    "id": "arxiv-2610.19119",
    "title": "A combinatorial proof of the Chan--Robbins--Yuen volume formula",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1416,7 +1416,7 @@
   {
    "id": "arxiv-2605.15395",
    "title": "Equivalence and Separation for Multivariate Matrix-Exponential and Phase-Type Distribution Classes",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1491,7 +1491,7 @@
   {
    "id": "arxiv-2312.14661",
    "title": "A modular bisimulation characterisation for fragments of hybrid logic",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1506,7 +1506,7 @@
   {
    "id": "arxiv-1910.05120",
    "title": "Deducibility of Identicals, Reflection Principle and Synthetic Connectives",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1521,7 +1521,7 @@
   {
    "id": "arxiv-2210.11650",
    "title": "Stable finiteness does not imply linear soficity",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1641,7 +1641,7 @@
   {
    "id": "arxiv-2608.00482",
    "title": "On the Iterate Convergence of AdaGrad for Generalized Smooth Convex Optimization",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1671,7 +1671,7 @@
   {
    "id": "arxiv-2610.05514",
    "title": "Nests and nest accessories",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",
@@ -1701,7 +1701,7 @@
   {
    "id": "arxiv-2608.18006",
    "title": "The obstruction to intrinsic perturbation for $A$-hypergeometric series",
-   "outcome": "pending",
+   "outcome": "known",
    "polarity": "proof",
    "points": 89,
    "accepted": "2026-11-28",

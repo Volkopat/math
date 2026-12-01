@@ -15,8 +15,8 @@ data, machine-readable, is in [results.json](results.json).
 | Status on Left to Solve | Count | Meaning |
 |---|---|---|
 | Original result | 102 | An open problem solved: the review confirmed that the formal statement says what the source says and found no earlier proof. Each has a PDF note. |
-| Known result | 319 | A result already proved in the literature, now formalised in Lean. |
-| Awaiting review | 122 | Lean accepted the proof; the statement has not been reviewed yet. These can still become any of the other three. |
+| Known result | 344 | A result already proved in the literature, now formalised in Lean. |
+| Awaiting review | 97 | Lean accepted the proof; the statement has not been reviewed yet. These can still become any of the other three. |
 | Mis-stated | 8 | The proof is correct for the formal statement, but the statement does not say what the problem says. Not solutions. See [corrections/](corrections/). |
 | Step | 4 | One hypothesis of a reduction of a larger problem. |
 

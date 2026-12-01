@@ -4,7 +4,7 @@
 |---|---|
 | Problem | `arxiv-2606.18956` — https://lefttosolve.com/p/arxiv-2606.18956 |
 | Source | arXiv abstracts (not formalized) — https://arxiv.org/abs/2606.18956 |
-| Status on Left to Solve | **Proof accepted by Lean; statement review pending** |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
 | Result | proof of the formal statement |
 | Accepted | 2026-11-28, pull request https://github.com/lefttosolve2/open-math-agents/pull/42595 |
 | Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
@@ -47,6 +47,12 @@ theorem main :
 
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
+
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the statement is Theorem 1 of the source paper (as its own docstring says), proved there; 1698-line proof.
+
+Evidence cited by the reviewer: https://arxiv.org/abs/2606.18956
 
 ## How to cite
 

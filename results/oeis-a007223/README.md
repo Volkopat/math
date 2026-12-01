@@ -28,6 +28,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A007223 itself records the resolution: 'It follows from my comments in A275206 that R. J. Mathar's conjecture is correct'; 137-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A007223
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A007223: Number of distinct perforation patterns for deriving (v,b) = (n+2,n) punctured convolutional codes from (2,1).. Left to Solve, problem oeis-a007223. https://github.com/Volkopat/math/tree/main/results/oeis-a007223 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

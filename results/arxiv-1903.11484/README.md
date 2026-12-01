@@ -31,6 +31,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open any more: connected 2K2-free graphs have cop number at most 2 is Turcotte's theorem (the proof follows Turcotte's Sections 3-4); 1095 lines.
+
+Evidence cited by the reviewer: https://arxiv.org/abs/1903.11484
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: Cop number of $2K_2$-free graphs. Left to Solve, problem arxiv-1903.11484. https://github.com/Volkopat/math/tree/main/results/arxiv-1903.11484 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

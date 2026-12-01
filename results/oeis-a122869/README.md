@@ -29,6 +29,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A122869 itself records the resolution: '[The conjecture is correct. - Jianing Song, Jun 20 2025]'; 412-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A122869
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A122869: Primes p that divide Lucas((p-1)/2), where Lucas is A000032.. Left to Solve, problem oeis-a122869. https://github.com/Volkopat/math/tree/main/results/oeis-a122869 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

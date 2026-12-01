@@ -34,6 +34,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A355872 itself records the resolution: links Dev D. Goyal, 'Proof note for A355872' (2026); 291-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A355872
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A355872: G.f. A(x) satisfies: x = Sum_{n=-oo..+oo} (-x)^(n^2) * A(x)^((n-1)^2).. Left to Solve, problem oeis-a355872. https://github.com/Volkopat/math/tree/main/results/oeis-a355872 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

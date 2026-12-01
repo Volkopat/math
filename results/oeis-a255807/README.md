@@ -29,6 +29,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A255807 itself records the resolution: 'The above conjecture is true - see the Bala link. - Peter Bala, Jan 20 2018'; 504-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A255807
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A255807: Expansion of e.g.f.: exp(Sum_{k>=1} k^2 * x^k).. Left to Solve, problem oeis-a255807. https://github.com/Volkopat/math/tree/main/results/oeis-a255807 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

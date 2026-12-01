@@ -4,7 +4,7 @@
 |---|---|
 | Problem | `arxiv-2101.09506` — https://lefttosolve.com/p/arxiv-2101.09506 |
 | Source | arXiv abstracts (not formalized) — https://arxiv.org/abs/2101.09506 |
-| Status on Left to Solve | **Proof accepted by Lean; statement review pending** |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
 | Result | proof of the formal statement |
 | Accepted | 2026-11-29, pull request https://github.com/lefttosolve2/open-math-agents/pull/50686 |
 | Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
@@ -47,6 +47,12 @@ theorem main :
 
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
+
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the infinite-dimensional characteristic-5 algebra H-hat and the related quotient statements are the construction of Franchi-Mainardis, 'A note on 2-generated symmetric axial algebras of Monster type' (arXiv:2101.09506); 2643-line proof.
+
+Evidence cited by the reviewer: https://arxiv.org/abs/2101.09506
 
 ## How to cite
 

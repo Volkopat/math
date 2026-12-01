@@ -31,6 +31,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: per the statement docstring and A123120, the characterization of sums of n nonzero squares is Dubouis (1911) / Grosswald Theorem 2; 236-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A123120
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A123120: Numbers k>0 such that m+k is not the sum of m nonzero squares for any m>5.. Left to Solve, problem oeis-a123120. https://github.com/Volkopat/math/tree/main/results/oeis-a123120 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

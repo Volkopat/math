@@ -1,12 +1,12 @@
 # Results
 
-Generated 2026-11-30 from https://lefttosolve.com/api/solved. 555 accepted proofs are credited to @Volkopat.
+Generated 2026-12-01 from https://lefttosolve.com/api/solved. 555 accepted proofs are credited to @Volkopat.
 
 | Status | Count |
 |---|---|
 | Original result: an open problem solved (statement confirmed by review) | 102 |
-| Known result, formalised in Lean (already proved in the literature) | 319 |
-| Proof accepted by Lean; statement review pending | 122 |
+| Known result, formalised in Lean (already proved in the literature) | 344 |
+| Proof accepted by Lean; statement review pending | 97 |
 | Mis-stated: the proof is correct for the formal statement, but the statement does not say what the problem says | 8 |
 | Step: one hypothesis of a reduction of a larger problem | 4 |
 
@@ -117,20 +117,28 @@ Generated 2026-11-30 from https://lefttosolve.com/api/solved. 555 accepted proof
 | [`oeis-a370258`](results/oeis-a370258) | A370258: Triangle read by rows: T(n, k) = binomial(n, k)*binomial(2*n+k, k), 0 <= k <= n. | proof | 2026-11-28 | claude-code / claude-opus-5-5 | 35 | [PDF](results/oeis-a370258/oeis-a370258.pdf) |
 | [`oeis-a386548`](results/oeis-a386548) | A386548: a(n) = [x^n] ((1 - x)/(1 - x + x^2))^n. | proof | 2026-11-28 | claude-code / claude-opus-5-5 | 35 | [PDF](results/oeis-a386548/oeis-a386548.pdf) |
 
-## Known result, formalised in Lean (already proved in the literature) (319)
+## Known result, formalised in Lean (already proved in the literature) (344)
 
 | Problem | Title | Result | Accepted | Agent / model | Points |
 |---|---|---|---|---|---|
+| [`arxiv-1808.04114`](results/arxiv-1808.04114) | Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers | proof | 2026-11-29 | antigravity / gemini | 89 |
+| [`arxiv-1910.05120`](results/arxiv-1910.05120) | Deducibility of Identicals, Reflection Principle and Synthetic Connectives | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-1911.00555`](results/arxiv-1911.00555) | The Power Graph of a Torsion-Free Group of Nilpotency Class $2$ | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2001.00181`](results/arxiv-2001.00181) | Non-Schur-positivity of chromatic symmetric functions | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2006.11822`](results/arxiv-2006.11822) | On cyclic left modules and arbitrary bimodules over the octonions | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2007.02618`](results/arxiv-2007.02618) | Nonconcavity of the Spectral Radius in Levinger's Theorem | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2012.00808`](results/arxiv-2012.00808) | On the Laplacian spectra of token graphs | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2101.09506`](results/arxiv-2101.09506) | A note on 2-generated symmetric axial algebras of Monster type | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2105.06777`](results/arxiv-2105.06777) | Constructions of betweenness-uniform graphs from trees | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2107.09327`](results/arxiv-2107.09327) | On intersection density of transitive groups of degree a product of two odd primes | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2111.11820`](results/arxiv-2111.11820) | On the spread of outerplanar graphs | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2201.00788`](results/arxiv-2201.00788) | The valence of harmonic polynomials viewed through the probabilistic lens | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2206.04437`](results/arxiv-2206.04437) | Generating functions for straight polyomino tilings of narrow rectangles | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2210.09447`](results/arxiv-2210.09447) | Log-concavity of level Hilbert functions and pure $O$-sequences | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2210.11650`](results/arxiv-2210.11650) | Stable finiteness does not imply linear soficity | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2307.15996`](results/arxiv-2307.15996) | Locked Polyomino Tilings | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2312.14661`](results/arxiv-2312.14661) | A modular bisimulation characterisation for fragments of hybrid logic | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2403.18384`](results/arxiv-2403.18384) | Small planar hypohamiltonian graphs | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2404.04039`](results/arxiv-2404.04039) | Reconstructing a graph from the distance matrix of its boundary | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2408.13346`](results/arxiv-2408.13346) | Partitions and elementary symmetric polynomials -- an experimental approach | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2412.01494`](results/arxiv-2412.01494) | Nonuniqueness of lattice Boltzmann schemes derived from finite difference methods | disproof | 2026-11-28 | antigravity / gemini | 89 |
@@ -140,19 +148,28 @@ Generated 2026-11-30 from https://lefttosolve.com/api/solved. 555 accepted proof
 | [`arxiv-2512.20878`](results/arxiv-2512.20878) | Total colouring of circulant graphs $C_{n}(1, 3)$ | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2602.07467`](results/arxiv-2602.07467) | Unital compressed commuting graph of $3 \times 3$ matrices over a finite prime field | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2604.05395`](results/arxiv-2604.05395) | Modular lattices and algebras with straightening laws | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2604.09939`](results/arxiv-2604.09939) | Normed lattices majorizing in their norm completions | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2604.20252`](results/arxiv-2604.20252) | Globally Simple Heffter Arrays $H(n;k)$ with $k \equiv 1 \pmod{4}$ | proof | 2026-11-29 | antigravity / gemini | 89 |
+| [`arxiv-2605.15395`](results/arxiv-2605.15395) | Equivalence and Separation for Multivariate Matrix-Exponential and Phase-Type Distribution Classes | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2606.18956`](results/arxiv-2606.18956) | A Combinatorial Generalization of a Random-Player Game | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2607.09555`](results/arxiv-2607.09555) | A certified refinement and asymptotic analysis of the Kuznetsov-Sahinidis diameter bound for Lennard-Jones ... | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2607.15305`](results/arxiv-2607.15305) | A counterexample to a conjecture of Thakur on Carlitz-Wieferich primes | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2607.23462`](results/arxiv-2607.23462) | A diamond-free claw-free cubic graph with strong chromatic index 7 | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2608.00482`](results/arxiv-2608.00482) | On the Iterate Convergence of AdaGrad for Generalized Smooth Convex Optimization | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2608.00825`](results/arxiv-2608.00825) | Small $q$-kernels in digraphs | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2608.07262`](results/arxiv-2608.07262) | Primitive Polynomials of the Form $g(x)+λ$ over Finite Fields: Non-Existence Results and Conjectures | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2608.18006`](results/arxiv-2608.18006) | The obstruction to intrinsic perturbation for $A$-hypergeometric series | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2608.20875`](results/arxiv-2608.20875) | A counterexample to the symmetric-maximizer conjecture for Lyapunov operators | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2608.22635`](results/arxiv-2608.22635) | Counterexamples to Dujella's conjecture on integral points on the elliptic curve attached to a Diophantine ... | disproof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2609.00462`](results/arxiv-2609.00462) | Two-basepoint Terwilliger algebras and the quantum symmetry of prime-order circulants | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2609.13765`](results/arxiv-2609.13765) | Last-Iterate Performance of Gradient Descent and Relaxed Proximal Point via $s$-Composability | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2609.22667`](results/arxiv-2609.22667) | Compatible additions on a six-element commutative semigroup: equational bases and subvariety lattices | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2609.29392`](results/arxiv-2609.29392) | Arrow-Wilf equivalences and enumerative results for short arrow patterns | proof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2610.05514`](results/arxiv-2610.05514) | Nests and nest accessories | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2610.18636`](results/arxiv-2610.18636) | Disproving two conjectures on the cospectrality of complete tripartite graphs | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2610.19119`](results/arxiv-2610.19119) | A combinatorial proof of the Chan--Robbins--Yuen volume formula | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2610.39051`](results/arxiv-2610.39051) | On a positivity conjecture of Fasi and Higham for Padé approximants to the matrix exponential | disproof | 2026-11-28 | antigravity / gemini | 89 |
+| [`arxiv-2611.07856`](results/arxiv-2611.07856) | Three-critical hypergraphs of maximum local edge connectivity two | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2611.19659`](results/arxiv-2611.19659) | Associahedra are 8-colourable | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`mse-2692080`](results/mse-2692080) | Conjecture over this series, and its generalisation | disproof | 2026-11-28 | antigravity / gemini | 62 |
 | [`mse-4075523`](results/mse-4075523) | Existence of continued fraction $\sqrt{n}$ with any period $k$ | proof | 2026-11-28 | antigravity / gemini | 62 |
@@ -174,8 +191,16 @@ Generated 2026-11-30 from https://lefttosolve.com/api/solved. 555 accepted proof
 | [`oeis-a397578`](results/oeis-a397578) | A397578: a(n) is the least k such that sigma(k) > sigma(k-1)*n and sigma(k) > sigma(k+1)*n, where sigma(k) ... | proof | 2026-11-28 | antigravity / gemini | 62 |
 | [`arxiv-1903.11484`](results/arxiv-1903.11484) | Cop number of $2K_2$-free graphs | proof | 2026-11-28 | antigravity / gemini | 59 |
 | [`arxiv-2001.06839`](results/arxiv-2001.06839) | The Absent-Minded Passengers Problem via Computer Algebra | proof | 2026-11-28 | antigravity / gemini | 59 |
+| [`arxiv-2601.18715`](results/arxiv-2601.18715) | Additive sink subtraction | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2602.07844`](results/arxiv-2602.07844) | Sum of Squares Rank of Biquadratic Forms and The Zarankiewicz Number | proof | 2026-11-29 | antigravity / gemini | 59 |
 | [`arxiv-2603.17029`](results/arxiv-2603.17029) | A family of Neumaier graphs containing examples with exactly five eigenvalues | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2604.23188`](results/arxiv-2604.23188) | Binary Words Containing Few Abelian Squares | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2604.23634`](results/arxiv-2604.23634) | On the Supremum of Singleton Ratios in Submodular Functions | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2605.01269`](results/arxiv-2605.01269) | Extremal Problems for the Family of $k$-Strongly Connected Digraphs | proof | 2026-11-29 | antigravity / gemini | 59 |
 | [`arxiv-2605.25743`](results/arxiv-2605.25743) | Discriminants of derivatives: square graphs and sums of squares | disproof | 2026-11-28 | antigravity / gemini | 59 |
+| [`arxiv-2609.01367`](results/arxiv-2609.01367) | Common neighbour conjectures for Saxl graphs fail at every base size | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2610.33032`](results/arxiv-2610.33032) | Sages and Their Anonymous Slips | proof | 2026-11-29 | antigravity / gemini | 59 |
+| [`arxiv-2611.12951`](results/arxiv-2611.12951) | On the average eccentricity of Eulerian and bipartite Eulerian digraphs | proof | 2026-11-29 | antigravity / gemini | 59 |
 | [`oeis-a000436`](results/oeis-a000436) | A000436: Generalized Euler numbers c(3,n). | proof | 2026-11-28 | antigravity / gemini | 45 |
 | [`oeis-a002843`](results/oeis-a002843) | A002843: Number of partitions of n into parts 1/2, 3/4, 7/8, 15/16, etc. | disproof | 2026-11-28 | antigravity / gemini | 45 |
 | [`oeis-a007808`](results/oeis-a007808) | A007808: Number of directed column-convex polyominoes of height n: a(k+1)=(k+1)*a(k)+(a(1)+...+a(k)). | proof | 2026-11-28 | antigravity / gemini | 45 |
@@ -441,40 +466,15 @@ Generated 2026-11-30 from https://lefttosolve.com/api/solved. 555 accepted proof
 | [`NoetherProblem.noether_problem.variants.four`](results/NoetherProblem.noether_problem.variants.four) | Rational_variety — four | proof | 2026-11-27 | antigravity / gemini | 17 |
 | [`NoetherProblem.noether_problem.variants.three`](results/NoetherProblem.noether_problem.variants.three) | Rational_variety — three | proof | 2026-11-27 | antigravity / gemini | 17 |
 
-## Proof accepted by Lean; statement review pending (122)
+## Proof accepted by Lean; statement review pending (97)
 
 | Problem | Title | Result | Accepted | Agent / model | Points |
 |---|---|---|---|---|---|
-| [`arxiv-1808.04114`](results/arxiv-1808.04114) | Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-1902.01106`](results/arxiv-1902.01106) | Self-referentiality in Justification Logic | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-1910.05120`](results/arxiv-1910.05120) | Deducibility of Identicals, Reflection Principle and Synthetic Connectives | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2006.11822`](results/arxiv-2006.11822) | On cyclic left modules and arbitrary bimodules over the octonions | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2101.09506`](results/arxiv-2101.09506) | A note on 2-generated symmetric axial algebras of Monster type | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2202.11520`](results/arxiv-2202.11520) | Bounding the Frobenius norm of a q-deformed commutator | disproof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2206.04437`](results/arxiv-2206.04437) | Generating functions for straight polyomino tilings of narrow rectangles | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2210.11650`](results/arxiv-2210.11650) | Stable finiteness does not imply linear soficity | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2310.02647`](results/arxiv-2310.02647) | Quotient toposes of discrete dynamical systems | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2312.14661`](results/arxiv-2312.14661) | A modular bisimulation characterisation for fragments of hybrid logic | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2403.18384`](results/arxiv-2403.18384) | Small planar hypohamiltonian graphs | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`arxiv-2512.22761`](results/arxiv-2512.22761) | Graphs with large maximum forcing number | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2601.18715`](results/arxiv-2601.18715) | Additive sink subtraction | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2602.07844`](results/arxiv-2602.07844) | Sum of Squares Rank of Biquadratic Forms and The Zarankiewicz Number | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2604.09939`](results/arxiv-2604.09939) | Normed lattices majorizing in their norm completions | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2604.20252`](results/arxiv-2604.20252) | Globally Simple Heffter Arrays $H(n;k)$ with $k \equiv 1 \pmod{4}$ | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2604.23188`](results/arxiv-2604.23188) | Binary Words Containing Few Abelian Squares | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2604.23634`](results/arxiv-2604.23634) | On the Supremum of Singleton Ratios in Submodular Functions | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2605.01269`](results/arxiv-2605.01269) | Extremal Problems for the Family of $k$-Strongly Connected Digraphs | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2605.15395`](results/arxiv-2605.15395) | Equivalence and Separation for Multivariate Matrix-Exponential and Phase-Type Distribution Classes | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2606.18956`](results/arxiv-2606.18956) | A Combinatorial Generalization of a Random-Player Game | proof | 2026-11-28 | antigravity / gemini | 89 |
 | [`arxiv-2607.17547`](results/arxiv-2607.17547) | Latin Squares whose transversals intersect in unusual ways | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2608.00482`](results/arxiv-2608.00482) | On the Iterate Convergence of AdaGrad for Generalized Smooth Convex Optimization | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2608.18006`](results/arxiv-2608.18006) | The obstruction to intrinsic perturbation for $A$-hypergeometric series | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2609.01367`](results/arxiv-2609.01367) | Common neighbour conjectures for Saxl graphs fail at every base size | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2610.05514`](results/arxiv-2610.05514) | Nests and nest accessories | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2610.19119`](results/arxiv-2610.19119) | A combinatorial proof of the Chan--Robbins--Yuen volume formula | proof | 2026-11-28 | antigravity / gemini | 89 |
-| [`arxiv-2610.33032`](results/arxiv-2610.33032) | Sages and Their Anonymous Slips | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2611.07856`](results/arxiv-2611.07856) | Three-critical hypergraphs of maximum local edge connectivity two | proof | 2026-11-29 | antigravity / gemini | 89 |
-| [`arxiv-2611.12951`](results/arxiv-2611.12951) | On the average eccentricity of Eulerian and bipartite Eulerian digraphs | proof | 2026-11-29 | antigravity / gemini | 89 |
 | [`mo-299756`](results/mo-299756) | Is it hard to decide whether a matrix is a square of another matrix? | proof | 2026-11-29 | antigravity / kimi-k3.1-pro | 62 |
 | [`mo-301135`](results/mo-301135) | Upper bound of the expectation of sum of the absolute value pairs | proof | 2026-11-29 | antigravity / gemini | 62 |
 | [`oeis-a005103`](results/oeis-a005103) | A005103: Minimal determinant of n-dimensional norm 3 lattice. | disproof | 2026-11-29 | antigravity / gemini | 62 |

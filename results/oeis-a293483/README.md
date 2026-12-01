@@ -35,6 +35,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A293483 itself records the resolution: 'a(n) = A000010(n)/A319100(n). This implies that the conjecture above is true. - Jianing Song, Nov 10 2019'; 310-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A293483
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A293483: The number of 6th powers in the multiplicative group modulo n.. Left to Solve, problem oeis-a293483. https://github.com/Volkopat/math/tree/main/results/oeis-a293483 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

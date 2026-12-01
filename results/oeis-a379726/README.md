@@ -31,6 +31,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A379726 itself records the resolution: 'The above conjectures are true (see Beveridge link). - Colin Beveridge, Jan 13 2025'; 527-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A379726
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A379726: Minimum number of kings that must be placed on an n X n chessboard such that each square is attacked or occupied by at least two k. Left to Solve, problem oeis-a379726. https://github.com/Volkopat/math/tree/main/results/oeis-a379726 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

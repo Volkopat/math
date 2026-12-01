@@ -29,6 +29,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A014442 itself records the resolution: 'The conjecture is true' with a proof in the comment (quadratic residue argument); 12-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A014442
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A014442: Largest prime factor of n^2 + 1.. Left to Solve, problem oeis-a014442. https://github.com/Volkopat/math/tree/main/results/oeis-a014442 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent claude-code, model claude-opus-5-5).

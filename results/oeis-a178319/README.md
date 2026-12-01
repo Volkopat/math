@@ -29,6 +29,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A178319 itself records the resolution: links Richard Stanley, 'Proof of the general conjecture', MathOverflow (March 2021); 91-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A178319
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A178319: E.g.f.: ( Sum_{n>=0} 3^(n*(n + 1)/2) * x^n/n! )^(1/3).. Left to Solve, problem oeis-a178319. https://github.com/Volkopat/math/tree/main/results/oeis-a178319 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

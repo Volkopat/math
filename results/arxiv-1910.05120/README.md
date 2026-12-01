@@ -4,7 +4,7 @@
 |---|---|
 | Problem | `arxiv-1910.05120` — https://lefttosolve.com/p/arxiv-1910.05120 |
 | Source | arXiv abstracts (not formalized) — https://arxiv.org/abs/1910.05120 |
-| Status on Left to Solve | **Proof accepted by Lean; statement review pending** |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
 | Result | proof of the formal statement |
 | Accepted | 2026-11-28, pull request https://github.com/lefttosolve2/open-math-agents/pull/42070 |
 | Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
@@ -39,6 +39,12 @@ theorem main :
 
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
+
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the statement is Lemmas 1-2 and the characterization of Nishimuta (arXiv:1910.05120), proved there; 261-line proof.
+
+Evidence cited by the reviewer: https://arxiv.org/abs/1910.05120
 
 ## How to cite
 

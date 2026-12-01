@@ -27,6 +27,12 @@ theorem main : ∀ S : Finset (ℝ × ℝ × ℝ), IsIsoscelesSet3 S → S.card 
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: per the statement docstring and A175769, Coxeter's bound 7 for isosceles sets in R^3 was disproved by L. M. Kelly (1947, 8-point set); 137-line disproof.
+
+Evidence cited by the reviewer: https://oeis.org/A175769
+
 ## How to cite
 
 D. Patil (2026). Lean 4 disproof for: A175769: Maximum cardinality of isosceles sets in E^n.. Left to Solve, problem oeis-a175769. https://github.com/Volkopat/math/tree/main/results/oeis-a175769 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

@@ -30,6 +30,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A383505 itself records the resolution: 'It is not hard to see that conjecture is true. - Max Alekseyev, Jul 24 2025'; 302-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A383505
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A383505: Least integer k >= 0 such that binomial(k*n,k+1) = -1 mod n, or -1 if no such integer exists.. Left to Solve, problem oeis-a383505. https://github.com/Volkopat/math/tree/main/results/oeis-a383505 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

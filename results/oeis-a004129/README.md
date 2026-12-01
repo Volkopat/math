@@ -33,6 +33,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A004129 itself records the resolution: 'The g.f. ... conjectured by Simon Plouffe ... is wrong', Sean A. Irvine Nov 2015; 40-line disproof.
+
+Evidence cited by the reviewer: https://oeis.org/A004129
+
 ## How to cite
 
 D. Patil (2026). Lean 4 disproof for: A004129: Postage stamp problem: largest m such that there exists an n-subset S of nonnegative integers such that 1,...,m can be expressed a. Left to Solve, problem oeis-a004129. https://github.com/Volkopat/math/tree/main/results/oeis-a004129 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

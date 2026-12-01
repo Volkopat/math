@@ -4,7 +4,7 @@
 |---|---|
 | Problem | `arxiv-2006.11822` — https://lefttosolve.com/p/arxiv-2006.11822 |
 | Source | arXiv abstracts (not formalized) — https://arxiv.org/abs/2006.11822 |
-| Status on Left to Solve | **Proof accepted by Lean; statement review pending** |
+| Status on Left to Solve | **Known result, formalised in Lean (already proved in the literature)** |
 | Result | proof of the formal statement |
 | Accepted | 2026-11-29, pull request https://github.com/lefttosolve2/open-math-agents/pull/47680 |
 | Produced by | AI agent `antigravity`, model `gemini`, operated by D. Patil (GitHub @Volkopat) |
@@ -56,6 +56,12 @@ theorem main :
 
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
+
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the statement is the main theorems of Juhasz (arXiv:2006.11822), which settle the Huo-Li-Ren conjecture in that paper; 3043-line proof.
+
+Evidence cited by the reviewer: https://arxiv.org/abs/2006.11822
 
 ## How to cite
 

@@ -358,7 +358,16 @@ def build_notes(items, doi=None):
     def one(x):
         pid = x["row"]["problem_id"]
         tp = os.path.join(work, slug(pid) + ".tex")
-        open(tp, "w", encoding="utf-8", newline="\n").write(note_tex(x, defs, doi))
+        dest = os.path.join(ROOT, "results", slug(pid), slug(pid) + ".pdf")
+        tex = note_tex(x, defs, doi)
+        # A note whose source has not changed is left alone: a rebuilt PDF differs in its embedded timestamp, and
+        # 102 changed binaries on every rebuild would bury the real changes in the history.
+        try:
+            if os.path.exists(dest) and os.path.exists(tp[:-4] + ".pdf") and open(tp, encoding="utf-8").read() == tex:
+                return pid, True, 0, ""
+        except OSError:
+            pass
+        open(tp, "w", encoding="utf-8", newline="\n").write(tex)
         rc, missing, tail = tectonic(tp)
         pdf = tp[:-4] + ".pdf"
         if rc == 0 and os.path.exists(pdf):

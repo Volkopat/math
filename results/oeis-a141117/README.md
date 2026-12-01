@@ -35,6 +35,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A141117 itself records the resolution: 'The conjecture is true (see link). - Yuan Chi, Aug 20 2026' (Zenodo proof); 365-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A141117
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A141117: G.f.: A(x) = G(G(x)) = G(x)*(1 + A(A(x))) where G(x) = x + x*G(G(G(x))) = g.f. of A091713.. Left to Solve, problem oeis-a141117. https://github.com/Volkopat/math/tree/main/results/oeis-a141117 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

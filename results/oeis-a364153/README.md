@@ -27,6 +27,12 @@ theorem main : ∃ C : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → a n < C * n
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: per the statement docstring and A364153, the conjecture was proved by Hegyvari; 148-line proof.
+
+Evidence cited by the reviewer: https://oeis.org/A364153
+
 ## How to cite
 
 D. Patil (2026). Lean 4 proof for: A364153: a(n) is the smallest positive integer such that from the set {1, 2, ..., a(n)} one can choose a sequence (s(1), s(2), ..., s(n)) i. Left to Solve, problem oeis-a364153. https://github.com/Volkopat/math/tree/main/results/oeis-a364153 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).

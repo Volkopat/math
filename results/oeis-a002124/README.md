@@ -32,6 +32,12 @@ theorem main :
 - [`statement.lean`](statement.lean)
 - [`proof.lean`](proof.lean)
 
+## Review record (from the site's review file, section `known`, 2026-12-01)
+
+> Night review: Not open: the OEIS entry A002124 itself records the resolution: 'The g.f. ... conjectured by Simon Plouffe in his 1992 dissertation is wrong'; 281-line disproof.
+
+Evidence cited by the reviewer: https://oeis.org/A002124
+
 ## How to cite
 
 D. Patil (2026). Lean 4 disproof for: A002124: Number of compositions of n into a sum of odd primes.. Left to Solve, problem oeis-a002124. https://github.com/Volkopat/math/tree/main/results/oeis-a002124 . doi:10.5281/zenodo.24698700 (machine-checked; produced by the AI agent antigravity, model gemini).
